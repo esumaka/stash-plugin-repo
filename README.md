@@ -8,6 +8,9 @@ A collection of plugins for [Stash](https://github.com/stashapp/stash), maintain
 
 ## Plugin List
 
+- [Glide Image Viewer](https://github.com/esumaka/glide-image-viewer)
+  - Replaces Stash’s default image viewer with a desktop- and mobile-friendly viewer featuring touch gestures, image details, and slideshows.
+
 - [External Player Launcher](https://github.com/esumaka/external-player-launcher)
   - This plugin adds support for launching videos in external media players from scene cards and scene detail pages.
 

@@ -1,0 +1,12 @@
+name: Glide Image Viewer
+description: >-
+  Replaces Stash's default image viewer on desktop and mobile. Open images as
+  usual and browse across pages with smooth transitions, a thumbnail filmstrip,
+  and touch gestures. Zoom, rotate, start a slideshow, or update ratings and
+  O Count without leaving the viewer.
+version: 0.1.0
+ui:
+  javascript:
+    - main.js
+  css:
+    - style.css
