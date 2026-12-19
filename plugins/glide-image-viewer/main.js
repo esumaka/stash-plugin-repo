@@ -858,11 +858,11 @@
 
     var placeholderSvg$1 = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"640\" viewBox=\"0 0 480 640\">\n  <rect width=\"480\" height=\"640\" fill=\"#15191e\"/>\n  <g fill=\"none\" stroke=\"#56606d\" stroke-width=\"6\" stroke-linejoin=\"round\">\n    <rect x=\"162\" y=\"256\" width=\"156\" height=\"128\" rx=\"16\"/>\n    <path d=\"m164 361 45-49 29 32 20-21 59 51\"/>\n    <circle cx=\"275\" cy=\"291\" r=\"10\"/>\n  </g>\n</svg>\n";
 
-    var english = {"common":{"close":"Close","saving":"Saving…","retrying":"Retrying…"},"viewer":{"title":"Image viewer","fallback":"Glide can’t open this list. Switching to the Stash preview.","navigation":{"previous":"Previous image","next":"Next image","jump":"Jump to an image","go":"Go to image","position":"Browsing position","invalidPosition":"Enter a whole number from 1–{total}","listChanged":"The list has changed","wrapStart":"First image","wrapEnd":"Last image","empty":"No images match the current conditions"},"filmstrip":{"title":"Filmstrip","selectImage":"Select image {position}"},"toolbar":{"menu":"More options","showExtension":"Show extended toolbar"},"fullscreen":{"enter":"Fullscreen (F)","exit":"Exit fullscreen (F)","unavailable":"Fullscreen unavailable","permissionDenied":"This page doesn’t allow fullscreen.","unsupported":"Your browser doesn’t support fullscreen.","requestDenied":"Your browser blocked fullscreen. Please try again.","unknown":"Fullscreen is unavailable on this page."},"download":{"original":"Download original file","unavailable":"The original file is unavailable for download.","failed":"The download didn’t start. Please try again.","errorTitle":"Download unavailable"},"slideshow":{"play":"Play slideshow (Space)","stop":"Stop slideshow (Space)","settings":"Slideshow settings","interval":"Slide interval","editInterval":"Slide interval (1–60s)","subtractSecond":"Subtract one second","addSecond":"Add one second","loop":"Loop playback","shuffle":"Shuffle"},"zoom":{"title":"Zoom","in":"Zoom in 10%","out":"Zoom out 10%","reset":"Reset zoom","lock":"Lock zoom","unlock":"Zoom locked (click to unlock)","locked":"Zoom locked","unlocked":"Zoom unlocked"},"viewMode":{"title":"View mode","fitWindow":"Fit to window","fitWidth":"Fit to width","fitHeight":"Fit to height","originalSize":"Original size (100%)"},"rotation":{"title":"Rotation","none":"No rotation","left":"Rotate 90° left","right":"Rotate 90° right","halfTurn":"Rotate 180°"},"information":{"title":"Information","close":"Close panel","dragToClose":"Drag handle to close information","date":"Date","resolution":"Resolution","fileSize":"File size","code":"Code","photographer":"Photographer","performers":"Performers","galleries":"Galleries","studio":"Studio","tags":"Tags","description":"Description","links":"Links","readMore":"Read more","showLess":"Show less","loadFailed":"Information could not be loaded. Click to retry."},"rating":{"title":"Rating","unrated":"Unrated","edit":"Edit rating","rateStars":"Rate {stars} stars","invalid":"Enter a rating from {min} to {max} with up to two decimal places. Leave it blank to remove the rating.","recovering":"Refreshing rating…","saveFailed":"Rating could not be saved for {image}. The current rating from Stash is shown.","recoveryFailed":"Rating could not be saved or refreshed for {image}. Please try again later."},"oCount":{"expand":"More actions","collapse":"Collapse actions","decrement":"Subtract one","reset":"Reset to zero","recovering":"Refreshing O Count…","retry":"Refresh O Count","saveFailed":"O Count could not be saved for {image}. Check the refreshed count before trying again.","recoveryFailed":"O Count could not be saved for {image}. Select “Refresh O Count” and check the count before trying again."},"loading":{"data":"Loading image data…","image":"Loading image…","dataFailed":"Image data could not be loaded. Click to retry.","unavailable":"Image unavailable","thumbnailFailed":"Thumbnail loading failed. Click to retry.","originalFailed":"Original image loading failed. Click to retry.","mediaFailed":"Image loading failed. Click to retry.","noFile":"No file is available for this image"},"video":{"title":"Video","play":"Play video","loadFailed":"Video loading failed. Click to retry.","unsupported":"This video format is not supported."}}};
+    var english = {"common":{"close":"Close","saving":"Saving…","retrying":"Retrying…"},"viewer":{"title":"Image viewer","fallback":"Glide couldn’t open this image. Using Stash’s default image viewer.","fallbackList":"Some information about this image list is missing. Using Stash’s default image viewer.","fallbackPosition":"Glide couldn’t find this image’s position in the list. Using Stash’s default image viewer.","fallbackRandom":"Random sorting may change the image order. Using Stash’s default image viewer.","navigation":{"previous":"Previous image","next":"Next image","jump":"Jump to an image","go":"Go to image","position":"Browsing position","invalidPosition":"Enter a whole number from 1–{total}","listChanged":"The list has changed","wrapStart":"First image","wrapEnd":"Last image","empty":"No images match the current conditions"},"filmstrip":{"title":"Filmstrip","selectImage":"Select image {position}"},"toolbar":{"menu":"More options","showExtension":"Show extended toolbar"},"fullscreen":{"enter":"Fullscreen (F)","exit":"Exit fullscreen (F)","unavailable":"Fullscreen unavailable","permissionDenied":"This page doesn’t allow fullscreen.","unsupported":"Your browser doesn’t support fullscreen.","requestDenied":"Your browser blocked fullscreen. Please try again.","unknown":"Fullscreen is unavailable on this page."},"download":{"original":"Download original file","unavailable":"The original file is unavailable for download.","failed":"The download didn’t start. Please try again.","errorTitle":"Download unavailable"},"slideshow":{"play":"Play slideshow (Space)","stop":"Stop slideshow (Space)","settings":"Slideshow settings","interval":"Slide interval","editInterval":"Slide interval (1–60s)","subtractSecond":"Subtract one second","addSecond":"Add one second","loop":"Loop playback","shuffle":"Shuffle"},"zoom":{"title":"Zoom","in":"Zoom in 10%","out":"Zoom out 10%","reset":"Reset zoom","lock":"Lock zoom","unlock":"Zoom locked (click to unlock)","locked":"Zoom locked","unlocked":"Zoom unlocked"},"viewMode":{"title":"View mode","fitWindow":"Fit to window","fitWidth":"Fit to width","fitHeight":"Fit to height","originalSize":"Original size (100%)"},"rotation":{"title":"Rotation","none":"No rotation","left":"Rotate 90° left","right":"Rotate 90° right","halfTurn":"Rotate 180°"},"information":{"title":"Information","close":"Close panel","dragToClose":"Drag handle to close information","date":"Date","resolution":"Resolution","fileSize":"File size","code":"Code","photographer":"Photographer","performers":"Performers","galleries":"Galleries","studio":"Studio","tags":"Tags","description":"Description","links":"Links","readMore":"Read more","showLess":"Show less","loadFailed":"Information could not be loaded. Click to retry."},"rating":{"title":"Rating","unrated":"Unrated","edit":"Edit rating","rateStars":"Rate {stars} stars","invalid":"Enter a rating from {min} to {max} with up to two decimal places. Leave it blank to remove the rating.","recovering":"Refreshing rating…","saveFailed":"Rating could not be saved for {image}. The current rating from Stash is shown.","recoveryFailed":"Rating could not be saved or refreshed for {image}. Please try again later."},"oCount":{"expand":"More actions","collapse":"Collapse actions","decrement":"Subtract one","reset":"Reset to zero","recovering":"Refreshing O Count…","retry":"Refresh O Count","saveFailed":"O Count could not be saved for {image}. Check the refreshed count before trying again.","recoveryFailed":"O Count could not be saved for {image}. Select “Refresh O Count” and check the count before trying again."},"loading":{"data":"Loading image data…","image":"Loading image…","dataFailed":"Image data could not be loaded. Click to retry.","positionFailed":"Glide couldn’t find this image’s position in the list. Click to retry.","unavailable":"Image unavailable","thumbnailFailed":"Thumbnail loading failed. Click to retry.","originalFailed":"Original image loading failed. Click to retry.","mediaFailed":"Image loading failed. Click to retry.","noFile":"No file is available for this image"},"video":{"title":"Video","play":"Play video","loadFailed":"Video loading failed. Click to retry.","unsupported":"This video format is not supported."}}};
 
-    var simplified = {"common":{"close":"关闭","saving":"正在保存…","retrying":"正在重试…"},"viewer":{"title":"图片浏览器","fallback":"Glide 无法打开这个列表，已切换到 Stash 自带的预览。","navigation":{"previous":"上一张","next":"下一张","jump":"跳转到图片","go":"跳转至目标图片","position":"浏览序号","invalidPosition":"请输入 1–{total} 的整数","listChanged":"列表已变化","wrapStart":"已回到第一张","wrapEnd":"已回到最后一张","empty":"没有符合条件的图片"},"filmstrip":{"title":"缩略图条","selectImage":"选择第 {position} 张图片"},"toolbar":{"menu":"更多选项","showExtension":"显示扩展工具栏"},"fullscreen":{"enter":"全屏 (F)","exit":"退出全屏 (F)","unavailable":"全屏不可用","permissionDenied":"当前页面不允许全屏显示","unsupported":"当前浏览器不支持全屏显示","requestDenied":"浏览器阻止了全屏显示，请重试","unknown":"当前页面无法使用全屏"},"download":{"original":"下载原文件","unavailable":"没有可供下载的原文件","failed":"下载未能开始，请重试","errorTitle":"下载不可用"},"slideshow":{"play":"播放幻灯片 (Space)","stop":"停止幻灯片 (Space)","settings":"幻灯片设置","interval":"播放间隔","editInterval":"播放间隔 (1–60秒)","subtractSecond":"减少1秒","addSecond":"增加1秒","loop":"循环播放","shuffle":"随机播放"},"zoom":{"title":"缩放","in":"放大 10%","out":"缩小 10%","reset":"重置缩放倍率","lock":"锁定缩放比例","unlock":"已锁定缩放比例 (点击解锁)","locked":"已锁定缩放比例","unlocked":"已解锁缩放比例"},"viewMode":{"title":"浏览方式","fitWindow":"适应窗口","fitWidth":"适应宽度","fitHeight":"适应高度","originalSize":"原始大小 (100%)"},"rotation":{"title":"旋转","none":"不旋转","left":"逆时针旋转 90°","right":"顺时针旋转 90°","halfTurn":"旋转 180°"},"information":{"title":"信息","close":"关闭面板","dragToClose":"拖动手柄收起信息","date":"日期","resolution":"分辨率","fileSize":"文件大小","code":"作品代号","photographer":"摄影师","performers":"演员","galleries":"图库","studio":"工作室","tags":"标签","description":"简介","links":"链接","readMore":"展开全文","showLess":"收起","loadFailed":"信息加载失败，点击重试"},"rating":{"title":"评分","unrated":"未评分","edit":"编辑评分","rateStars":"评为 {stars} 星","invalid":"请输入 {min} 到 {max} 之间的评分，最多保留两位小数。留空即可清除评分。","recovering":"正在刷新评分…","saveFailed":"{image} 的评分保存失败，已显示 Stash 中的最新评分。","recoveryFailed":"{image} 的评分保存失败，也无法获取最新评分。请稍后重试。"},"oCount":{"expand":"展开辅助操作","collapse":"收起操作项","decrement":"减少 1","reset":"重置为 0","recovering":"正在刷新 O Count…","retry":"刷新计数","saveFailed":"{image} 的 O Count 保存失败，已刷新计数。请先核对，以免重复操作。","recoveryFailed":"{image} 的 O Count 保存失败。请点击“刷新计数”，核对后再继续。"},"loading":{"data":"正在加载图片数据…","image":"正在加载图片…","dataFailed":"图片数据加载失败，点击重试","unavailable":"图片不可用","thumbnailFailed":"缩略图加载失败，点击重试","originalFailed":"原图加载失败，点击重试","mediaFailed":"图片加载失败，点击重试","noFile":"此图片没有可用文件"},"video":{"title":"视频","play":"播放视频","loadFailed":"视频加载失败，点击重试","unsupported":"暂不支持此视频格式"}}};
+    var simplified = {"common":{"close":"关闭","saving":"正在保存…","retrying":"正在重试…"},"viewer":{"title":"图片浏览器","fallback":"Glide 暂时无法打开这张图片，已使用 Stash 默认图片浏览器。","fallbackList":"当前图片列表的信息不完整，已使用 Stash 默认图片浏览器。","fallbackPosition":"Glide 无法确定这张图片在列表中的位置，已使用 Stash 默认图片浏览器。","fallbackRandom":"当前随机排序可能导致图片顺序变化，已使用 Stash 默认图片浏览器。","navigation":{"previous":"上一张","next":"下一张","jump":"跳转到图片","go":"跳转至目标图片","position":"浏览序号","invalidPosition":"请输入 1–{total} 的整数","listChanged":"列表已变化","wrapStart":"已回到第一张","wrapEnd":"已回到最后一张","empty":"没有符合条件的图片"},"filmstrip":{"title":"缩略图条","selectImage":"选择第 {position} 张图片"},"toolbar":{"menu":"更多选项","showExtension":"显示扩展工具栏"},"fullscreen":{"enter":"全屏 (F)","exit":"退出全屏 (F)","unavailable":"全屏不可用","permissionDenied":"当前页面不允许全屏显示","unsupported":"当前浏览器不支持全屏显示","requestDenied":"浏览器阻止了全屏显示，请重试","unknown":"当前页面无法使用全屏"},"download":{"original":"下载原文件","unavailable":"没有可供下载的原文件","failed":"下载未能开始，请重试","errorTitle":"下载不可用"},"slideshow":{"play":"播放幻灯片 (Space)","stop":"停止幻灯片 (Space)","settings":"幻灯片设置","interval":"播放间隔","editInterval":"播放间隔 (1–60秒)","subtractSecond":"减少1秒","addSecond":"增加1秒","loop":"循环播放","shuffle":"随机播放"},"zoom":{"title":"缩放","in":"放大 10%","out":"缩小 10%","reset":"重置缩放倍率","lock":"锁定缩放比例","unlock":"已锁定缩放比例 (点击解锁)","locked":"已锁定缩放比例","unlocked":"已解锁缩放比例"},"viewMode":{"title":"浏览方式","fitWindow":"适应窗口","fitWidth":"适应宽度","fitHeight":"适应高度","originalSize":"原始大小 (100%)"},"rotation":{"title":"旋转","none":"不旋转","left":"逆时针旋转 90°","right":"顺时针旋转 90°","halfTurn":"旋转 180°"},"information":{"title":"信息","close":"关闭面板","dragToClose":"拖动手柄收起信息","date":"日期","resolution":"分辨率","fileSize":"文件大小","code":"作品代号","photographer":"摄影师","performers":"演员","galleries":"图库","studio":"工作室","tags":"标签","description":"简介","links":"链接","readMore":"展开全文","showLess":"收起","loadFailed":"信息加载失败，点击重试"},"rating":{"title":"评分","unrated":"未评分","edit":"编辑评分","rateStars":"评为 {stars} 星","invalid":"请输入 {min} 到 {max} 之间的评分，最多保留两位小数。留空即可清除评分。","recovering":"正在刷新评分…","saveFailed":"{image} 的评分保存失败，已显示 Stash 中的最新评分。","recoveryFailed":"{image} 的评分保存失败，也无法获取最新评分。请稍后重试。"},"oCount":{"expand":"展开辅助操作","collapse":"收起操作项","decrement":"减少 1","reset":"重置为 0","recovering":"正在刷新 O Count…","retry":"刷新计数","saveFailed":"{image} 的 O Count 保存失败，已刷新计数。请先核对，以免重复操作。","recoveryFailed":"{image} 的 O Count 保存失败。请点击“刷新计数”，核对后再继续。"},"loading":{"data":"正在加载图片数据…","image":"正在加载图片…","dataFailed":"图片数据加载失败，点击重试","positionFailed":"暂时无法确定这张图片在列表中的位置，请重试。","unavailable":"图片不可用","thumbnailFailed":"缩略图加载失败，点击重试","originalFailed":"原图加载失败，点击重试","mediaFailed":"图片加载失败，点击重试","noFile":"此图片没有可用文件"},"video":{"title":"视频","play":"播放视频","loadFailed":"视频加载失败，点击重试","unsupported":"暂不支持此视频格式"}}};
 
-    var traditional = {"common":{"close":"關閉","saving":"正在儲存…","retrying":"正在重試…"},"viewer":{"title":"圖片瀏覽器","fallback":"Glide 無法開啟這份清單，已改用 Stash 內建的預覽功能。","navigation":{"previous":"上一張","next":"下一張","jump":"跳至圖片","go":"跳至目標圖片","position":"瀏覽序號","invalidPosition":"請輸入 1–{total} 的整數","listChanged":"清單已變更","wrapStart":"已回到第一張","wrapEnd":"已回到最後一張","empty":"沒有符合條件的圖片"},"filmstrip":{"title":"縮圖列","selectImage":"選擇第 {position} 張圖片"},"toolbar":{"menu":"更多選項","showExtension":"顯示擴充工具列"},"fullscreen":{"enter":"全螢幕 (F)","exit":"結束全螢幕 (F)","unavailable":"無法使用全螢幕","permissionDenied":"此頁面不允許全螢幕顯示","unsupported":"目前的瀏覽器不支援全螢幕顯示","requestDenied":"瀏覽器阻擋了全螢幕顯示，請再試一次","unknown":"目前頁面無法使用全螢幕"},"download":{"original":"下載原始檔案","unavailable":"沒有可供下載的原始檔案","failed":"無法開始下載，請再試一次","errorTitle":"無法下載"},"slideshow":{"play":"播放幻燈片 (Space)","stop":"停止幻燈片 (Space)","settings":"幻燈片設定","interval":"播放間隔","editInterval":"播放間隔 (1–60秒)","subtractSecond":"減少1秒","addSecond":"增加1秒","loop":"循環播放","shuffle":"隨機播放"},"zoom":{"title":"縮放","in":"放大 10%","out":"縮小 10%","reset":"重設縮放倍率","lock":"鎖定縮放比例","unlock":"已鎖定縮放比例 (點擊解鎖)","locked":"已鎖定縮放比例","unlocked":"已解除縮放鎖定"},"viewMode":{"title":"瀏覽方式","fitWindow":"適應視窗","fitWidth":"適應寬度","fitHeight":"適應高度","originalSize":"原始大小 (100%)"},"rotation":{"title":"旋轉","none":"不旋轉","left":"逆時針旋轉 90°","right":"順時針旋轉 90°","halfTurn":"旋轉 180°"},"information":{"title":"資訊","close":"關閉面板","dragToClose":"拖動手柄收起資訊","date":"日期","resolution":"解析度","fileSize":"檔案大小","code":"作品代號","photographer":"攝影師","performers":"演員","galleries":"圖庫","studio":"工作室","tags":"標籤","description":"簡介","links":"連結","readMore":"展開全文","showLess":"收合","loadFailed":"資訊載入失敗，點擊重試"},"rating":{"title":"評分","unrated":"未評分","edit":"編輯評分","rateStars":"評為 {stars} 星","invalid":"請輸入 {min} 到 {max} 之間的評分，最多兩位小數。留空即可清除評分。","recovering":"正在重新整理評分…","saveFailed":"{image} 的評分儲存失敗，已顯示 Stash 中的最新評分。","recoveryFailed":"{image} 的評分儲存失敗，也無法取得最新評分。請稍後再試。"},"oCount":{"expand":"展開輔助操作","collapse":"收合操作項","decrement":"減少 1","reset":"重設為 0","recovering":"正在重新整理 O Count…","retry":"重新整理計數","saveFailed":"{image} 的 O Count 儲存失敗，已重新整理計數。請先確認，以免重複操作。","recoveryFailed":"{image} 的 O Count 儲存失敗。請點選「重新整理計數」，確認後再繼續。"},"loading":{"data":"正在載入圖片資料…","image":"正在載入圖片…","dataFailed":"圖片資料載入失敗，點擊重試","unavailable":"圖片無法使用","thumbnailFailed":"縮圖載入失敗，點擊重試","originalFailed":"原圖載入失敗，點擊重試","mediaFailed":"圖片載入失敗，點擊重試","noFile":"此圖片沒有可用檔案"},"video":{"title":"影片","play":"播放影片","loadFailed":"影片載入失敗，點擊重試","unsupported":"暫不支援此影片格式"}}};
+    var traditional = {"common":{"close":"關閉","saving":"正在儲存…","retrying":"正在重試…"},"viewer":{"title":"圖片瀏覽器","fallback":"Glide 暫時無法開啟這張圖片，已使用 Stash 預設圖片瀏覽器。","fallbackList":"目前的圖片清單資訊不完整，已使用 Stash 預設圖片瀏覽器。","fallbackPosition":"Glide 無法確定這張圖片在清單中的位置，已使用 Stash 預設圖片瀏覽器。","fallbackRandom":"目前的隨機排序可能使圖片順序改變，已使用 Stash 預設圖片瀏覽器。","navigation":{"previous":"上一張","next":"下一張","jump":"跳至圖片","go":"跳至目標圖片","position":"瀏覽序號","invalidPosition":"請輸入 1–{total} 的整數","listChanged":"清單已變更","wrapStart":"已回到第一張","wrapEnd":"已回到最後一張","empty":"沒有符合條件的圖片"},"filmstrip":{"title":"縮圖列","selectImage":"選擇第 {position} 張圖片"},"toolbar":{"menu":"更多選項","showExtension":"顯示擴充工具列"},"fullscreen":{"enter":"全螢幕 (F)","exit":"結束全螢幕 (F)","unavailable":"無法使用全螢幕","permissionDenied":"此頁面不允許全螢幕顯示","unsupported":"目前的瀏覽器不支援全螢幕顯示","requestDenied":"瀏覽器阻擋了全螢幕顯示，請再試一次","unknown":"目前頁面無法使用全螢幕"},"download":{"original":"下載原始檔案","unavailable":"沒有可供下載的原始檔案","failed":"無法開始下載，請再試一次","errorTitle":"無法下載"},"slideshow":{"play":"播放幻燈片 (Space)","stop":"停止幻燈片 (Space)","settings":"幻燈片設定","interval":"播放間隔","editInterval":"播放間隔 (1–60秒)","subtractSecond":"減少1秒","addSecond":"增加1秒","loop":"循環播放","shuffle":"隨機播放"},"zoom":{"title":"縮放","in":"放大 10%","out":"縮小 10%","reset":"重設縮放倍率","lock":"鎖定縮放比例","unlock":"已鎖定縮放比例 (點擊解鎖)","locked":"已鎖定縮放比例","unlocked":"已解除縮放鎖定"},"viewMode":{"title":"瀏覽方式","fitWindow":"適應視窗","fitWidth":"適應寬度","fitHeight":"適應高度","originalSize":"原始大小 (100%)"},"rotation":{"title":"旋轉","none":"不旋轉","left":"逆時針旋轉 90°","right":"順時針旋轉 90°","halfTurn":"旋轉 180°"},"information":{"title":"資訊","close":"關閉面板","dragToClose":"拖動手柄收起資訊","date":"日期","resolution":"解析度","fileSize":"檔案大小","code":"作品代號","photographer":"攝影師","performers":"演員","galleries":"圖庫","studio":"工作室","tags":"標籤","description":"簡介","links":"連結","readMore":"展開全文","showLess":"收合","loadFailed":"資訊載入失敗，點擊重試"},"rating":{"title":"評分","unrated":"未評分","edit":"編輯評分","rateStars":"評為 {stars} 星","invalid":"請輸入 {min} 到 {max} 之間的評分，最多兩位小數。留空即可清除評分。","recovering":"正在重新整理評分…","saveFailed":"{image} 的評分儲存失敗，已顯示 Stash 中的最新評分。","recoveryFailed":"{image} 的評分儲存失敗，也無法取得最新評分。請稍後再試。"},"oCount":{"expand":"展開輔助操作","collapse":"收合操作項","decrement":"減少 1","reset":"重設為 0","recovering":"正在重新整理 O Count…","retry":"重新整理計數","saveFailed":"{image} 的 O Count 儲存失敗，已重新整理計數。請先確認，以免重複操作。","recoveryFailed":"{image} 的 O Count 儲存失敗。請點選「重新整理計數」，確認後再繼續。"},"loading":{"data":"正在載入圖片資料…","image":"正在載入圖片…","dataFailed":"圖片資料載入失敗，點擊重試","positionFailed":"暫時無法確定這張圖片在清單中的位置，請重試。","unavailable":"圖片無法使用","thumbnailFailed":"縮圖載入失敗，點擊重試","originalFailed":"原圖載入失敗，點擊重試","mediaFailed":"圖片載入失敗，點擊重試","noFile":"此圖片沒有可用檔案"},"video":{"title":"影片","play":"播放影片","loadFailed":"影片載入失敗，點擊重試","unsupported":"暫不支援此影片格式"}}};
 
     function messagesFor(locale) {
         if (locale === "zh-CN")
@@ -1487,6 +1487,1014 @@
         };
     }
 
+    // The selected image can change during a read. Search all pages already
+    // received for the current ID, without restarting the request budget.
+    async function locateImage(boundary, variables, estimate, currentId, signal) {
+        const size = Math.min(variables.filter.per_page, 1000);
+        const expected = Math.floor((estimate - 1) / size) + 1;
+        const positions = new Map();
+        let total = Infinity;
+        for (const page of [expected, expected - 1, expected + 1]) {
+            const start = (page - 1) * size;
+            if (page < 1 || start >= total)
+                continue;
+            const result = await boundary.page({
+                ...variables,
+                filter: { ...variables.filter, page, per_page: size },
+            }, signal);
+            if (signal.aborted)
+                return null;
+            total = result.totalCount;
+            if (!Number.isSafeInteger(total) ||
+                total < 0 ||
+                result.images.length > size)
+                return null;
+            for (const [i, image] of result.images.entries()) {
+                if (positions.has(image.id))
+                    return null;
+                positions.set(image.id, start + i + 1);
+            }
+            const id = currentId();
+            const position = id && positions.get(id);
+            if (position && position <= total)
+                return { position, total, id };
+        }
+        return null;
+    }
+
+    function browsingWindow(position, total, radius) {
+        if (total < 1 || position < 1 || position > total)
+            return [];
+        const positions = new Set([position]);
+        for (let distance = 1; distance <= radius && positions.size < total; distance++) {
+            positions.add(((position - 1 + distance) % total) + 1);
+            positions.add(((((position - 1 - distance) % total) + total) % total) + 1);
+        }
+        return [...positions];
+    }
+
+    function positionBlocked(snapshot) {
+        return (snapshot.positionCheck === "failed" || snapshot.positionCheck === "retrying");
+    }
+    function readonlyCopy(value) {
+        const copy = JSON.parse(JSON.stringify(value));
+        function freeze(item) {
+            if (item && typeof item === "object") {
+                for (const child of Object.values(item))
+                    freeze(child);
+                Object.freeze(item);
+            }
+        }
+        freeze(copy);
+        return copy;
+    }
+    function createBrowsingSet(entry, imageId, boundary, prefetch = false, writes) {
+        const index = entry.images.findIndex((image) => image.id === imageId);
+        const { page, per_page: perPage, sort } = entry.variables.filter;
+        const offset = entry.imageOffset ?? 0;
+        const targetPosition = entry.targetPosition;
+        let position = targetPosition ?? (page - 1) * perPage + offset + index + 1;
+        const explicitTarget = targetPosition !== undefined;
+        let initialGalleryPage = explicitTarget &&
+            !!entry.source?.galleryId &&
+            entry.intent !== "image" &&
+            entry.intent !== "image-preview" &&
+            entry.intent !== "image-wall";
+        if ((entry.verifyPosition && !boundary) ||
+            (!explicitTarget && (index < 0 || !imageId)) ||
+            (explicitTarget && (!boundary || position < 1)) ||
+            !entry.listId ||
+            !Number.isSafeInteger(entry.generation) ||
+            !Number.isSafeInteger(page) ||
+            page < 1 ||
+            !Number.isSafeInteger(perPage) ||
+            perPage < 1 ||
+            !Number.isSafeInteger(offset) ||
+            offset < 0 ||
+            (entry.totalCount !== null &&
+                (!Number.isSafeInteger(entry.totalCount) || entry.totalCount < 0)) ||
+            !Number.isSafeInteger(position) ||
+            (entry.totalCount !== null &&
+                position > entry.totalCount &&
+                entry.totalCount !== 0) ||
+            entry.images.length + offset > perPage ||
+            (!explicitTarget &&
+                entry.images.filter((candidate) => candidate.id === imageId).length !==
+                    1) ||
+            sort === "random" ||
+            sort === "random_-1")
+            return null;
+        const targetIndex = explicitTarget
+            ? position - (page - 1) * perPage - offset - 1
+            : index;
+        const start = Math.max(0, Math.min(targetIndex - 500, entry.images.length - 1000));
+        let context = readonlyCopy({
+            ...entry,
+            images: [],
+            imageOffset: offset + start,
+        });
+        const records = new Map();
+        const retained = writes?.retain();
+        for (let at = start; at < Math.min(start + 1000, entry.images.length); at++) {
+            const image = entry.images[at];
+            if (image)
+                records.set((page - 1) * perPage + offset + at + 1, {
+                    image: readonlyCopy(image),
+                    status: "ready",
+                    version: 0,
+                });
+        }
+        const listeners = new Set();
+        const requests = new Map();
+        let metadataRequired = false;
+        let visiblePositions = [];
+        let disposed = false;
+        let stopped = false;
+        let sequence = 0;
+        let selection = 0;
+        let selectionKind = explicitTarget ? "jump" : "step";
+        let acceptedTotal = 0;
+        let locationRequest;
+        let locationTimer;
+        // Beyond the initial page there is no local ID to look up. Apply these
+        // steps to the last identifiable selection once its position is known.
+        let pendingSteps;
+        let refreshRequest;
+        let refreshRead;
+        let refreshTimer;
+        let refreshKey;
+        let refreshEntry;
+        let noticeTimer;
+        let awaitingInitialPage = initialGalleryPage || (explicitTarget && !records.get(position)?.image);
+        let snapshot = Object.freeze({
+            collectionVersion: 1,
+            refreshing: false,
+            refreshFailed: false,
+            initialLoadFailed: false,
+            positionCheck: entry.verifyPosition ? "pending" : null,
+            entry: context,
+            image: records.get(position)?.image ?? null,
+            dataStatus: records.get(position)?.image ? "ready" : "loading",
+            metadataStatus: "ready",
+            dataRetrying: false,
+            positionValid: true,
+            notice: null,
+            position,
+            totalCount: entry.totalCount ?? position,
+            totalCountKnown: entry.totalCount !== null,
+            resources: counts(),
+        });
+        function counts() {
+            const started = [...requests.values()].filter((request) => request.started);
+            const running = started.reduce((count, request) => count + 1 + Number(!!request.previewPending), 0);
+            return Object.freeze({
+                cachedRecords: records.size,
+                dataRequests: running +
+                    Number(!!locationRequest) +
+                    Number(!!refreshRequest && !refreshRequest.signal.aborted),
+                queuedDataRequests: requests.size - started.length,
+                metadataVersions: writes?.versionCount() ?? 0,
+            });
+        }
+        function trim() {
+            const protectedPositions = new Set(browsingWindow(position, snapshot.totalCount, 25));
+            while (records.size > 1000) {
+                const victim = [...records.keys()].find((at) => !protectedPositions.has(at));
+                if (victim === undefined)
+                    break;
+                records.delete(victim);
+            }
+        }
+        function dataStatus() {
+            if (snapshot.refreshFailed)
+                return "failed";
+            if (snapshot.refreshing)
+                return "loading";
+            if (snapshot.totalCountKnown && snapshot.totalCount === 0)
+                return "empty";
+            const record = records.get(position);
+            if (record?.status === "failed" || record?.status === "unavailable")
+                return record.status;
+            if (initialGalleryPage)
+                return "loading";
+            return !record?.image || (boundary && !complete(record.image))
+                ? "loading"
+                : "ready";
+        }
+        function complete(image) {
+            return (!!image &&
+                "thumbnail" in image.paths &&
+                (!boundary?.mediaFields ||
+                    ("image" in image.paths && Array.isArray(image.visual_files))));
+        }
+        function hasMetadata(image) {
+            return [
+                "title",
+                "code",
+                "date",
+                "photographer",
+                "details",
+                "urls",
+                "rating100",
+                "o_counter",
+                "visual_files",
+                "performers",
+                "galleries",
+                "studio",
+                "tags",
+            ].every((key) => key in image);
+        }
+        function metadataStatus() {
+            if (snapshot.refreshing)
+                return snapshot.refreshFailed ? "failed" : "loading";
+            if (snapshot.totalCount === 0)
+                return "empty";
+            const record = records.get(position);
+            if (record?.status === "unavailable")
+                return "unavailable";
+            if (record?.metadataFailed || record?.status === "failed")
+                return "failed";
+            return !metadataRequired ||
+                !boundary ||
+                (record?.image && hasMetadata(record.image))
+                ? "ready"
+                : "loading";
+        }
+        function publish() {
+            trim();
+            const status = dataStatus();
+            if (status === "ready" || status === "empty")
+                awaitingInitialPage = false;
+            retained?.update([...records.values()].flatMap((record) => record.image ? [record.image.id] : []));
+            snapshot = Object.freeze({
+                ...snapshot,
+                position,
+                positionValid: snapshot.totalCountKnown &&
+                    snapshot.totalCount > 0 &&
+                    position <= snapshot.totalCount,
+                dataStatus: status,
+                initialLoadFailed: awaitingInitialPage && status === "failed",
+                metadataStatus: metadataStatus(),
+                dataRetrying: !stopped && records.get(position)?.status === "retrying",
+                entry: Object.freeze({
+                    ...context,
+                    images: Object.freeze([...records.values()].flatMap((record) => record.image ? [record.image] : [])),
+                }),
+                resources: counts(),
+            });
+            for (const listener of listeners)
+                listener();
+        }
+        function notify(notice) {
+            if (noticeTimer !== undefined)
+                clearTimeout(noticeTimer);
+            noticeTimer = undefined;
+            snapshot = Object.freeze({ ...snapshot, notice });
+            if (notice)
+                noticeTimer = setTimeout(() => {
+                    noticeTimer = undefined;
+                    snapshot = Object.freeze({ ...snapshot, notice: null });
+                    publish();
+                }, 1500);
+        }
+        function cancel(key, request) {
+            requests.delete(key);
+            if (request.timer !== undefined)
+                clearTimeout(request.timer);
+            request.abort.abort();
+            request.read?.release();
+        }
+        function cancelOutsideRange() {
+            const required = [
+                ...visiblePositions,
+                ...(prefetch
+                    ? browsingWindow(position, snapshot.totalCount, 25)
+                    : [position]),
+            ];
+            for (const [key, request] of requests) {
+                const outsideWindow = !visiblePositions.some((at) => at >= request.first && at <= request.last) &&
+                    (prefetch
+                        ? !required.some((at) => at >= request.first && at <= request.last)
+                        : request.last < position - 25 || request.first > position + 25);
+                const queuedForAnotherPosition = !prefetch &&
+                    !request.started &&
+                    (position < request.first || position > request.last);
+                if (outsideWindow || queuedForAnotherPosition)
+                    cancel(key, request);
+            }
+        }
+        function markFailed(request) {
+            const at = request.imageId
+                ? request.requestedAt
+                : position >= request.first && position <= request.last
+                    ? position
+                    : request.requestedAt;
+            const record = records.get(at);
+            if (record?.image && complete(record.image))
+                records.set(at, { ...record, metadataFailed: true });
+            if (initialGalleryPage || !record?.image || !complete(record.image))
+                records.set(at, {
+                    image: record?.image ?? null,
+                    status: "failed",
+                    version: record?.version ?? 0,
+                });
+        }
+        function merge(at, value, order, read, synchronized) {
+            const previous = records.get(at);
+            if (previous?.image && previous.image.id !== value.id)
+                return;
+            const update = readonlyCopy(read && writes ? writes.filterRead(value, read) : value);
+            const accepted = {};
+            const merged = { ...previous?.image };
+            const versions = { ...previous?.fieldVersions };
+            for (const [field, incoming] of Object.entries(update)) {
+                if (field === "paths") {
+                    const paths = { ...previous?.image?.paths };
+                    for (const [name, path] of Object.entries(update.paths)) {
+                        const key = `paths.${name}`;
+                        if ((versions[key] ?? 0) <= order) {
+                            Object.assign(paths, { [name]: path });
+                            versions[key] = order;
+                        }
+                    }
+                    merged.paths = Object.freeze(paths);
+                }
+                else if ((versions[field] ?? 0) <= order) {
+                    merged[field] = incoming;
+                    versions[field] = order;
+                    if (field === "rating100" || field === "o_counter")
+                        Object.assign(accepted, { [field]: incoming });
+                }
+            }
+            records.set(at, {
+                // Incoming fields and retained descendants are already immutable.
+                image: Object.freeze(merged),
+                status: previous?.status === "unavailable" ? "unavailable" : "ready",
+                version: Math.max(previous?.version ?? 0, order),
+                fieldVersions: versions,
+            });
+            if (read && Object.keys(accepted).length) {
+                const fields = { id: value.id, ...accepted };
+                if (synchronized)
+                    synchronized.push(fields);
+                else
+                    writes?.synchronizeReads([fields]);
+            }
+        }
+        function ensureAt(at) {
+            if (stopped ||
+                disposed ||
+                snapshot.totalCount === 0 ||
+                at > snapshot.totalCount)
+                return;
+            const record = records.get(at);
+            if (record?.status === "failed" || record?.status === "unavailable")
+                return;
+            const existing = record?.image;
+            // Provisional offsets must not be mixed with authoritative page reads.
+            if (snapshot.positionCheck && (!existing || at !== position))
+                return;
+            const initialPage = initialGalleryPage && at === targetPosition;
+            if (!initialPage &&
+                existing &&
+                (complete(existing) || !boundary) &&
+                (at !== position ||
+                    !metadataRequired ||
+                    !boundary ||
+                    hasMetadata(existing) ||
+                    record?.metadataFailed))
+                return;
+            if (!boundary) {
+                records.set(at, { image: null, status: "failed", version: 0 });
+                return;
+            }
+            const requestedPage = Math.floor((at - 1) / 50) + 1;
+            const fetchImage = initialPage ? undefined : existing;
+            const key = fetchImage ? `image:${fetchImage.id}` : `page:${requestedPage}`;
+            const pending = requests.get(key);
+            if (pending) {
+                if (at === position)
+                    pending.selection = selection;
+                return;
+            }
+            requests.set(key, {
+                abort: new AbortController(),
+                first: fetchImage ? at : (requestedPage - 1) * 50 + 1,
+                last: fetchImage ? at : requestedPage * 50,
+                requestedAt: at,
+                page: requestedPage,
+                imageId: fetchImage?.id,
+                selection,
+                started: false,
+            });
+        }
+        function ensure() {
+            if (snapshot.refreshing)
+                return;
+            const required = prefetch && boundary
+                ? browsingWindow(position, snapshot.totalCount, 25)
+                : [position];
+            for (const at of new Set([...required, ...visiblePositions]))
+                ensureAt(at);
+            pump();
+            publish();
+        }
+        function pump() {
+            if (stopped || disposed)
+                return;
+            while (counts().dataRequests < 2) {
+                const next = [...requests]
+                    .filter(([, request]) => !request.started)
+                    .sort(([, a], [, b]) => {
+                    const distance = (request) => {
+                        const direct = Math.max(request.first - position, position - request.last, 0);
+                        return prefetch
+                            ? Math.min(direct, Math.abs(position + snapshot.totalCount - request.last), Math.abs(request.first + snapshot.totalCount - position))
+                            : direct;
+                    };
+                    return distance(a) - distance(b);
+                })[0];
+                if (!next)
+                    return;
+                if (counts().dataRequests + (needsPreview(next[1]) ? 2 : 1) > 2)
+                    return;
+                next[1].started = true;
+                void run(next[0], next[1]);
+            }
+        }
+        function needsPreview(request) {
+            return (initialGalleryPage &&
+                request.requestedAt === targetPosition &&
+                !!context.source?.galleryId &&
+                !!boundary?.galleryImage &&
+                !records.get(request.requestedAt)?.image);
+        }
+        function acceptTotal(count, order, request) {
+            if (order <= acceptedTotal)
+                return false;
+            acceptedTotal = order;
+            snapshot = Object.freeze({
+                ...snapshot,
+                totalCount: count,
+                totalCountKnown: true,
+            });
+            if (position > count) {
+                notify("list-changed");
+                if (request.selection === selection &&
+                    selectionKind === "jump" &&
+                    count > 0)
+                    position = count;
+            }
+            if (count === 0) {
+                if (explicitTarget)
+                    position = 0;
+                records.clear();
+                for (const [key, other] of requests)
+                    if (other !== request)
+                        cancel(key, other);
+            }
+            return true;
+        }
+        async function run(key, request) {
+            if (!boundary)
+                return;
+            const order = ++sequence;
+            request.read = writes?.beginRead();
+            const valid = () => !disposed &&
+                !stopped &&
+                !request.abort.signal.aborted &&
+                requests.get(key) === request;
+            request.timer = setTimeout(() => {
+                if (!valid())
+                    return;
+                markFailed(request);
+                cancel(key, request);
+                pump();
+                publish();
+            }, 30_000);
+            let followup = false;
+            try {
+                if (request.imageId) {
+                    const response = await boundary.image(request.imageId, request.abort.signal);
+                    if (!valid())
+                        return;
+                    if (response &&
+                        (response.id !== request.imageId || !complete(response)))
+                        throw new Error("The image response is incomplete or has an unexpected ID.");
+                    for (const [at, record] of records) {
+                        if (record.image?.id !== request.imageId)
+                            continue;
+                        if (response) {
+                            merge(at, response, order, request.read);
+                            if (metadataRequired && !hasMetadata(response)) {
+                                const accepted = records.get(at);
+                                if (accepted)
+                                    records.set(at, { ...accepted, metadataFailed: true });
+                            }
+                        }
+                        else
+                            records.set(at, {
+                                ...record,
+                                status: "unavailable",
+                                version: order,
+                            });
+                    }
+                }
+                else {
+                    if (needsPreview(request) &&
+                        context.source?.galleryId &&
+                        boundary.galleryImage) {
+                        request.previewPending = true;
+                        void boundary
+                            .galleryImage(context.source.galleryId, request.requestedAt - 1, request.abort.signal)
+                            .then((image) => {
+                            if (!valid() ||
+                                !initialGalleryPage ||
+                                !image ||
+                                records.get(request.requestedAt)?.image)
+                                return;
+                            merge(request.requestedAt, image, order, request.read);
+                            snapshot = Object.freeze({
+                                ...snapshot,
+                                image: records.get(position)?.image ?? null,
+                            });
+                            publish();
+                        })
+                            .catch(() => {
+                            /* The effective page remains authoritative when preview lookup fails. */
+                        })
+                            .finally(() => {
+                            request.previewPending = false;
+                            if (valid()) {
+                                pump();
+                                publish();
+                            }
+                        });
+                    }
+                    const response = await boundary.page({
+                        ...context.variables,
+                        filter: {
+                            ...context.variables.filter,
+                            page: request.page,
+                            per_page: 50,
+                        },
+                    }, request.abort.signal);
+                    if (!valid())
+                        return;
+                    if (!Number.isSafeInteger(response.totalCount) ||
+                        response.totalCount < 0 ||
+                        response.images.length > 50)
+                        throw new Error("The image page response is invalid.");
+                    const synchronized = [];
+                    if (initialGalleryPage && request.requestedAt === targetPosition) {
+                        for (let at = request.first; at <= request.last; at++)
+                            records.delete(at);
+                        initialGalleryPage = false;
+                    }
+                    response.images.forEach((value, index) => {
+                        const at = (request.page - 1) * 50 + index + 1;
+                        if (at <= response.totalCount)
+                            merge(at, value, order, request.read, synchronized);
+                    });
+                    writes?.synchronizeReads(synchronized);
+                    const previousPosition = position;
+                    acceptTotal(response.totalCount, order, request);
+                    followup =
+                        position !== previousPosition && !records.get(position)?.image;
+                    if (position >= request.first &&
+                        position <= request.last &&
+                        position <= snapshot.totalCount) {
+                        if (!records.get(position)?.image)
+                            markFailed(request);
+                        else if (!complete(records.get(position)?.image) ||
+                            (metadataRequired &&
+                                !hasMetadata(records.get(position)?.image)))
+                            followup = true;
+                    }
+                }
+                snapshot = Object.freeze({
+                    ...snapshot,
+                    image: snapshot.totalCount === 0
+                        ? null
+                        : (records.get(position)?.image ??
+                            (position > snapshot.totalCount ? snapshot.image : null)),
+                });
+            }
+            catch {
+                if (valid())
+                    markFailed(request);
+            }
+            finally {
+                if (requests.get(key) === request) {
+                    if (request.previewPending)
+                        request.abort.abort();
+                    if (request.timer !== undefined)
+                        clearTimeout(request.timer);
+                    requests.delete(key);
+                    cancelOutsideRange();
+                    if (followup)
+                        ensureAt(position);
+                    if (prefetch) {
+                        for (const at of browsingWindow(position, snapshot.totalCount, 25))
+                            if (records.get(at)?.image)
+                                ensureAt(at);
+                    }
+                    pump();
+                    publish();
+                }
+                request.read?.release();
+            }
+        }
+        function cancelLocation() {
+            locationRequest?.abort();
+            locationRequest = undefined;
+            pendingSteps = undefined;
+            clearTimeout(locationTimer);
+        }
+        function checkPosition() {
+            if (!boundary || stopped || disposed || locationRequest)
+                return;
+            const abort = new AbortController();
+            locationRequest = abort;
+            const fail = () => {
+                if (abort.signal.aborted)
+                    return;
+                position = pendingSteps?.from ?? position;
+                cancelLocation();
+                snapshot = Object.freeze({
+                    ...snapshot,
+                    image: records.get(position)?.image ?? null,
+                    positionCheck: "failed",
+                });
+                pump();
+                publish();
+            };
+            locationTimer = setTimeout(fail, 30_000);
+            void locateImage(boundary, context.variables, position, () => records.get(pendingSteps?.from ?? position)?.image?.id, abort.signal).then((result) => {
+                if (abort.signal.aborted)
+                    return;
+                const selected = records.get(pendingSteps?.from ?? position);
+                if (!result || !selected || selected.image?.id !== result.id) {
+                    fail();
+                    return;
+                }
+                const delta = pendingSteps?.delta ?? 0;
+                cancelLocation();
+                // Only the selected ID is confirmed. Let normal reads repopulate
+                // its neighbors without resetting the current media or view.
+                records.clear();
+                position =
+                    ((((result.position - 1 + delta) % result.total) + result.total) %
+                        result.total) +
+                        1;
+                records.set(result.position, selected);
+                snapshot = Object.freeze({
+                    ...snapshot,
+                    image: records.get(position)?.image ?? null,
+                    positionCheck: null,
+                    totalCount: result.total,
+                });
+                cancelOutsideRange();
+                ensure();
+            }, fail);
+        }
+        publish();
+        function stop() {
+            if (stopped)
+                return;
+            stopped = true;
+            cancelLocation();
+            refreshRequest?.abort();
+            refreshRead?.release();
+            clearTimeout(refreshTimer);
+            clearTimeout(noticeTimer);
+            for (const [key, request] of requests)
+                cancel(key, request);
+            publish();
+        }
+        return {
+            refresh(next, key, retry = false) {
+                if (disposed || stopped || !boundary || next.listId !== context.listId)
+                    return "invalid";
+                if (!retry && key === refreshKey)
+                    return "ignored";
+                refreshKey = key;
+                cancelLocation();
+                refreshEntry = readonlyCopy({ ...next, images: [] });
+                refreshRequest?.abort();
+                refreshRead?.release();
+                clearTimeout(refreshTimer);
+                for (const [requestKey, request] of requests)
+                    cancel(requestKey, request);
+                records.clear();
+                initialGalleryPage = false;
+                const abort = new AbortController();
+                refreshRequest = abort;
+                const version = snapshot.collectionVersion + 1;
+                context = readonlyCopy({ ...next, images: [], imageOffset: 0 });
+                snapshot = Object.freeze({
+                    ...snapshot,
+                    collectionVersion: version,
+                    positionCheck: null,
+                    refreshing: true,
+                    refreshFailed: false,
+                });
+                publish();
+                const read = writes?.beginRead();
+                refreshRead = read;
+                const valid = () => !disposed &&
+                    !stopped &&
+                    !abort.signal.aborted &&
+                    refreshRequest === abort;
+                const fail = () => {
+                    if (!valid())
+                        return;
+                    abort.abort();
+                    clearTimeout(refreshTimer);
+                    read?.release();
+                    records.clear();
+                    snapshot = Object.freeze({ ...snapshot, refreshFailed: true });
+                    publish();
+                };
+                refreshTimer = setTimeout(fail, 30_000);
+                void (async () => {
+                    try {
+                        let target = Math.max(1, position);
+                        let page = Math.floor((target - 1) / 50) + 1;
+                        let response;
+                        // Each follow-up moves to a strictly lower page, bounded by the timeout.
+                        for (;;) {
+                            response = await boundary.page({
+                                ...context.variables,
+                                filter: { ...context.variables.filter, page, per_page: 50 },
+                            }, abort.signal);
+                            if (!valid())
+                                return;
+                            if (!Number.isSafeInteger(response.totalCount) ||
+                                response.totalCount < 0 ||
+                                response.images.length > 50)
+                                throw new Error("The refreshed image page is invalid.");
+                            target =
+                                response.totalCount === 0
+                                    ? 0
+                                    : Math.min(target, response.totalCount);
+                            const finalPage = Math.floor((Math.max(1, target) - 1) / 50) + 1;
+                            if (!target || finalPage === page)
+                                break;
+                            page = finalPage;
+                        }
+                        const order = ++sequence;
+                        const synchronized = [];
+                        response.images.forEach((image, index) => {
+                            const at = (page - 1) * 50 + index + 1;
+                            if (at <= response.totalCount)
+                                merge(at, image, order, read, synchronized);
+                        });
+                        if (target && !records.get(target)?.image)
+                            throw new Error("The refreshed position is missing.");
+                        writes?.synchronizeReads(synchronized);
+                        position = target;
+                        acceptedTotal = order;
+                        snapshot = Object.freeze({
+                            ...snapshot,
+                            totalCount: response.totalCount,
+                            totalCountKnown: true,
+                            refreshing: false,
+                            refreshFailed: false,
+                            image: records.get(position)?.image ?? null,
+                            notice: null,
+                        });
+                        clearTimeout(refreshTimer);
+                        refreshRequest = undefined;
+                        publish();
+                        ensure();
+                    }
+                    catch {
+                        fail();
+                    }
+                    finally {
+                        read?.release();
+                    }
+                })();
+                return "accepted";
+            },
+            getSnapshot: () => snapshot,
+            imageAt: (at) => records.get(at)?.image ?? null,
+            setVisiblePositions(positions) {
+                if (stopped ||
+                    disposed ||
+                    (positions.length === visiblePositions.length &&
+                        positions.every((at, index) => at === visiblePositions[index])))
+                    return;
+                visiblePositions = positions;
+                cancelOutsideRange();
+                ensure();
+            },
+            getMediaDemand() {
+                const neighbors = browsingWindow(position, snapshot.totalCount, 25);
+                const neighborPositions = new Set(neighbors);
+                const at = (radius) => (position > snapshot.totalCount &&
+                    snapshot.image &&
+                    snapshot.totalCount > 0
+                    ? [position]
+                    : radius === 25
+                        ? neighbors
+                        : browsingWindow(position, snapshot.totalCount, radius)).flatMap((at, distance) => {
+                    const record = records.get(at);
+                    return record?.image && record.status !== "unavailable"
+                        ? [{ image: record.image, distance }]
+                        : [];
+                });
+                return {
+                    collectionVersion: snapshot.collectionVersion,
+                    current: snapshot.dataStatus === "empty" ||
+                        snapshot.dataStatus === "unavailable"
+                        ? null
+                        : snapshot.image,
+                    thumbnails: [
+                        ...at(25),
+                        ...visiblePositions
+                            .filter((value) => !neighborPositions.has(value))
+                            .flatMap((value) => {
+                            const record = records.get(value);
+                            return record?.image && record.status !== "unavailable"
+                                ? [
+                                    {
+                                        image: record.image,
+                                        distance: Math.abs(value - position),
+                                    },
+                                ]
+                                : [];
+                        }),
+                    ],
+                    originals: at(1),
+                    cachedImages: [...records.values()].flatMap((record) => record.image && record.status !== "unavailable" ? [record.image] : []),
+                };
+            },
+            acceptMetadata(fields) {
+                if (stopped || disposed)
+                    return;
+                for (const [at, record] of records) {
+                    if (record.image?.id === fields.id)
+                        merge(at, { paths: {}, ...fields }, ++sequence);
+                }
+                snapshot = Object.freeze({
+                    ...snapshot,
+                    image: snapshot.refreshing
+                        ? snapshot.image?.id === fields.id
+                            ? readonlyCopy({ ...snapshot.image, ...fields })
+                            : snapshot.image
+                        : (records.get(position)?.image ?? null),
+                });
+                publish();
+            },
+            start() {
+                if (snapshot.positionCheck === "pending")
+                    checkPosition();
+                ensure();
+            },
+            requireMetadata(required) {
+                if (metadataRequired === required)
+                    return;
+                metadataRequired = required;
+                ensure();
+            },
+            stop,
+            subscribe(listener) {
+                listeners.add(listener);
+                return () => {
+                    listeners.delete(listener);
+                };
+            },
+            select(command) {
+                if (stopped || disposed)
+                    return "ignored";
+                if (command.type === "retry-position") {
+                    if (snapshot.positionCheck !== "failed")
+                        return "ignored";
+                    snapshot = Object.freeze({ ...snapshot, positionCheck: "retrying" });
+                    checkPosition();
+                    publish();
+                    return "accepted";
+                }
+                if (snapshot.refreshing) {
+                    if (command.type === "retry-data" &&
+                        snapshot.refreshFailed &&
+                        refreshEntry &&
+                        refreshKey)
+                        return this.refresh(refreshEntry, refreshKey, true);
+                    return "ignored";
+                }
+                if (!snapshot.totalCountKnown && command.type !== "retry-data")
+                    return "ignored";
+                if (command.type === "retry-metadata") {
+                    const failed = records.get(position);
+                    if (!failed?.metadataFailed && failed?.status !== "failed")
+                        return "ignored";
+                    records.set(position, {
+                        ...failed,
+                        metadataFailed: false,
+                        status: failed.status === "failed" ? "retrying" : failed.status,
+                    });
+                    ensure();
+                    return "accepted";
+                }
+                if (command.type === "retry-data") {
+                    const failed = records.get(position);
+                    if (failed?.status !== "failed")
+                        return "ignored";
+                    records.set(position, { ...failed, status: "retrying" });
+                    ensure();
+                    return "accepted";
+                }
+                if (positionBlocked(snapshot))
+                    return "ignored";
+                const steps = command.type === "jump" ? 1 : (command.steps ?? 1);
+                if (!Number.isSafeInteger(steps) || steps < 1)
+                    return "invalid";
+                const total = snapshot.totalCount;
+                const direction = command.type === "next" ? 1 : -1;
+                // Compute the position before the final step without loading intermediate images.
+                // Preserve the notice produced by repeated single steps, including wraparound.
+                const initial = position > total ? (direction > 0 ? 0 : total + 1) : position;
+                const previous = steps === 1 || !total
+                    ? initial
+                    : ((((initial - 1 + direction * ((steps - 1) % total)) % total) +
+                        total) %
+                        total) +
+                        1;
+                const target = command.type === "jump" ? command.position : previous + direction;
+                if (command.type === "jump" &&
+                    (!Number.isSafeInteger(target) ||
+                        target < 1 ||
+                        target > snapshot.totalCount)) {
+                    notify("invalid-position");
+                    publish();
+                    return "invalid";
+                }
+                if (snapshot.totalCount === 0 ||
+                    (snapshot.totalCount === 1 && position === 1))
+                    return "ignored";
+                selection++;
+                selectionKind = command.type === "jump" ? "jump" : "step";
+                notify(target > snapshot.totalCount
+                    ? "wrap-start"
+                    : target < 1
+                        ? "wrap-end"
+                        : null);
+                position =
+                    target > snapshot.totalCount
+                        ? 1
+                        : target < 1
+                            ? snapshot.totalCount
+                            : target;
+                cancelOutsideRange();
+                const cached = records.get(position);
+                if (snapshot.positionCheck && command.type === "jump" && !cached?.image) {
+                    // An explicit jump to an uncached position supersedes the opening request.
+                    cancelLocation();
+                    records.clear();
+                    snapshot = Object.freeze({ ...snapshot, positionCheck: null });
+                }
+                else if (snapshot.positionCheck && !cached?.image) {
+                    pendingSteps = {
+                        from: pendingSteps?.from ?? initial,
+                        delta: ((pendingSteps?.delta ?? 0) + direction * (steps % total)) % total,
+                    };
+                }
+                else {
+                    pendingSteps = undefined;
+                }
+                if (cached) {
+                    records.delete(position);
+                    records.set(position, cached);
+                }
+                snapshot = Object.freeze({ ...snapshot, image: cached?.image ?? null });
+                ensure();
+                return "accepted";
+            },
+            dispose() {
+                if (disposed)
+                    return;
+                stop();
+                disposed = true;
+                clearTimeout(noticeTimer);
+                for (const [key, request] of requests)
+                    cancel(key, request);
+                records.clear();
+                retained?.dispose();
+                listeners.clear();
+                snapshot = Object.freeze({
+                    ...snapshot,
+                    entry: Object.freeze({ ...context, images: Object.freeze([]) }),
+                    image: null,
+                    dataRetrying: false,
+                    resources: counts(),
+                });
+            },
+        };
+    }
+
     const placeholder = `data:image/svg+xml,${encodeURIComponent(placeholderSvg)}`;
     /** React owns the shell; the strip owns its window, media patches and motion. */
     function createFilmstripUI(React) {
@@ -1521,7 +2529,8 @@
                     else if (snapshot.status === "open")
                         wasVisible = false;
                     const visible = filmstrip.visible || (snapshot.status === "closing" && wasVisible);
-                    const disabled = snapshot.refreshing ||
+                    const disabled = positionBlocked(snapshot) ||
+                        snapshot.refreshing ||
                         snapshot.initialLoadFailed ||
                         !snapshot.totalCountKnown;
                     const nextShellKey = `${visible}:${disabled}:${filmstrip.height}:${filmstrip.lift}:${filmstrip.bottom}`;
@@ -2185,7 +3194,9 @@
                         ? messages.slideshow.stop
                         : messages.slideshow.play, title: snapshot.slideshow.playing
                         ? messages.slideshow.stop
-                        : messages.slideshow.play, "aria-pressed": snapshot.slideshow.playing, disabled: snapshot.status !== "open" || snapshot.totalCount < 2, onClick: () => session.dispatch({ type: "toggle-slideshow", source: "button" }) }, snapshot.slideshow.playing ? (React.createElement(IconPlayerPauseFilled, { size: 20, "aria-hidden": "true" })) : (React.createElement(IconPlayerPlayFilled, { size: 20, "aria-hidden": "true" }))),
+                        : messages.slideshow.play, "aria-pressed": snapshot.slideshow.playing, disabled: snapshot.status !== "open" ||
+                        snapshot.totalCount < 2 ||
+                        positionBlocked(snapshot), onClick: () => session.dispatch({ type: "toggle-slideshow", source: "button" }) }, snapshot.slideshow.playing ? (React.createElement(IconPlayerPauseFilled, { size: 20, "aria-hidden": "true" })) : (React.createElement(IconPlayerPlayFilled, { size: 20, "aria-hidden": "true" }))),
                 React.createElement("button", { className: `glide-tool-btn glide-fullscreen-btn${snapshot.browserActions.fullscreen ? " active" : ""}`, type: "button", title: snapshot.browserActions.fullscreen
                         ? messages.fullscreen.exit
                         : messages.fullscreen.enter, "aria-label": snapshot.browserActions.fullscreen
@@ -3073,34 +4084,6 @@
         };
     }
 
-    function canonical(value) {
-        if (Array.isArray(value))
-            return value.map(canonical);
-        if (value && typeof value === "object")
-            return Object.fromEntries(Object.entries(value)
-                .sort(([a], [b]) => a.localeCompare(b))
-                .map(([key, item]) => [key, canonical(item)]));
-        return value;
-    }
-    /** Pagination and display mode do not change the browsing set. */
-    function browsingIdentity(entry) {
-        const { page: _page, per_page: _perPage, ...filter } = entry.variables.filter;
-        return JSON.stringify(canonical({
-            kind: entry.kind,
-            source: entry.source,
-            filter,
-            image_filter: entry.variables.image_filter,
-        }));
-    }
-    function writeChangesBrowsingSet(entry, field) {
-        const sort = entry.variables.filter.sort;
-        const sorts = field === "rating100" ? ["rating", "rating100"] : ["o_counter", "o_count"];
-        const containsField = (value) => !!value &&
-            typeof value === "object" &&
-            Object.entries(value).some(([key, child]) => key === field || containsField(child));
-        return (sorts.includes(sort ?? "") || containsField(entry.variables.image_filter));
-    }
-
     function createBrowserActions(publish, download) {
         let snapshot = Object.freeze({
             fullscreen: false,
@@ -3225,877 +4208,32 @@
         };
     }
 
-    function browsingWindow(position, total, radius) {
-        if (total < 1 || position < 1 || position > total)
-            return [];
-        const positions = new Set([position]);
-        for (let distance = 1; distance <= radius && positions.size < total; distance++) {
-            positions.add(((position - 1 + distance) % total) + 1);
-            positions.add(((((position - 1 - distance) % total) + total) % total) + 1);
-        }
-        return [...positions];
+    function canonical(value) {
+        if (Array.isArray(value))
+            return value.map(canonical);
+        if (value && typeof value === "object")
+            return Object.fromEntries(Object.entries(value)
+                .sort(([a], [b]) => a.localeCompare(b))
+                .map(([key, item]) => [key, canonical(item)]));
+        return value;
     }
-
-    function readonlyCopy(value) {
-        const copy = JSON.parse(JSON.stringify(value));
-        function freeze(item) {
-            if (item && typeof item === "object") {
-                for (const child of Object.values(item))
-                    freeze(child);
-                Object.freeze(item);
-            }
-        }
-        freeze(copy);
-        return copy;
+    /** Pagination and display mode do not change the browsing set. */
+    function browsingIdentity(entry) {
+        const { page: _page, per_page: _perPage, ...filter } = entry.variables.filter;
+        return JSON.stringify(canonical({
+            kind: entry.kind,
+            source: entry.source,
+            filter,
+            image_filter: entry.variables.image_filter,
+        }));
     }
-    function createBrowsingSet(entry, imageId, boundary, prefetch = false, writes) {
-        const index = entry.images.findIndex((image) => image.id === imageId);
-        const { page, per_page: perPage, sort } = entry.variables.filter;
-        const offset = entry.imageOffset ?? 0;
-        const targetPosition = entry.targetPosition;
-        let position = targetPosition ?? (page - 1) * perPage + offset + index + 1;
-        const explicitTarget = targetPosition !== undefined;
-        let initialGalleryPage = explicitTarget &&
-            !!entry.source?.galleryId &&
-            entry.intent !== "image" &&
-            entry.intent !== "image-preview" &&
-            entry.intent !== "image-wall";
-        if ((!explicitTarget && (index < 0 || !imageId)) ||
-            (explicitTarget && (!boundary || position < 1)) ||
-            !entry.listId ||
-            !Number.isSafeInteger(entry.generation) ||
-            !Number.isSafeInteger(page) ||
-            page < 1 ||
-            !Number.isSafeInteger(perPage) ||
-            perPage < 1 ||
-            !Number.isSafeInteger(offset) ||
-            offset < 0 ||
-            (entry.totalCount !== null &&
-                (!Number.isSafeInteger(entry.totalCount) || entry.totalCount < 0)) ||
-            !Number.isSafeInteger(position) ||
-            (entry.totalCount !== null &&
-                position > entry.totalCount &&
-                entry.totalCount !== 0) ||
-            entry.images.length + offset > perPage ||
-            (!explicitTarget &&
-                entry.images.filter((candidate) => candidate.id === imageId).length !==
-                    1) ||
-            sort === "random" ||
-            sort === "random_-1")
-            return null;
-        const targetIndex = explicitTarget
-            ? position - (page - 1) * perPage - offset - 1
-            : index;
-        const start = Math.max(0, Math.min(targetIndex - 500, entry.images.length - 1000));
-        let context = readonlyCopy({
-            ...entry,
-            images: [],
-            imageOffset: offset + start,
-        });
-        const records = new Map();
-        const retained = writes?.retain();
-        for (let at = start; at < Math.min(start + 1000, entry.images.length); at++) {
-            const image = entry.images[at];
-            if (image)
-                records.set((page - 1) * perPage + offset + at + 1, {
-                    image: readonlyCopy(image),
-                    status: "ready",
-                    version: 0,
-                });
-        }
-        const listeners = new Set();
-        const requests = new Map();
-        let metadataRequired = false;
-        let visiblePositions = [];
-        let disposed = false;
-        let stopped = false;
-        let sequence = 0;
-        let selection = 0;
-        let selectionKind = explicitTarget ? "jump" : "step";
-        let acceptedTotal = 0;
-        let refreshRequest;
-        let refreshRead;
-        let refreshTimer;
-        let refreshKey;
-        let refreshEntry;
-        let noticeTimer;
-        let awaitingInitialPage = initialGalleryPage || (explicitTarget && !records.get(position)?.image);
-        let snapshot = Object.freeze({
-            collectionVersion: 1,
-            refreshing: false,
-            refreshFailed: false,
-            initialLoadFailed: false,
-            entry: context,
-            image: records.get(position)?.image ?? null,
-            dataStatus: records.get(position)?.image ? "ready" : "loading",
-            metadataStatus: "ready",
-            dataRetrying: false,
-            positionValid: true,
-            notice: null,
-            position,
-            totalCount: entry.totalCount ?? position,
-            totalCountKnown: entry.totalCount !== null,
-            resources: counts(),
-        });
-        function counts() {
-            const started = [...requests.values()].filter((request) => request.started);
-            const running = started.reduce((count, request) => count + 1 + Number(!!request.previewPending), 0);
-            return Object.freeze({
-                cachedRecords: records.size,
-                dataRequests: running + Number(!!refreshRequest && !refreshRequest.signal.aborted),
-                queuedDataRequests: requests.size - started.length,
-                metadataVersions: writes?.versionCount() ?? 0,
-            });
-        }
-        function trim() {
-            const protectedPositions = new Set(browsingWindow(position, snapshot.totalCount, 25));
-            while (records.size > 1000) {
-                const victim = [...records.keys()].find((at) => !protectedPositions.has(at));
-                if (victim === undefined)
-                    break;
-                records.delete(victim);
-            }
-        }
-        function dataStatus() {
-            if (snapshot.refreshFailed)
-                return "failed";
-            if (snapshot.refreshing)
-                return "loading";
-            if (snapshot.totalCountKnown && snapshot.totalCount === 0)
-                return "empty";
-            const record = records.get(position);
-            if (record?.status === "failed" || record?.status === "unavailable")
-                return record.status;
-            if (initialGalleryPage)
-                return "loading";
-            return !record?.image || (boundary && !complete(record.image))
-                ? "loading"
-                : "ready";
-        }
-        function complete(image) {
-            return (!!image &&
-                "thumbnail" in image.paths &&
-                (!boundary?.mediaFields ||
-                    ("image" in image.paths && Array.isArray(image.visual_files))));
-        }
-        function hasMetadata(image) {
-            return [
-                "title",
-                "code",
-                "date",
-                "photographer",
-                "details",
-                "urls",
-                "rating100",
-                "o_counter",
-                "visual_files",
-                "performers",
-                "galleries",
-                "studio",
-                "tags",
-            ].every((key) => key in image);
-        }
-        function metadataStatus() {
-            if (snapshot.refreshing)
-                return snapshot.refreshFailed ? "failed" : "loading";
-            if (snapshot.totalCount === 0)
-                return "empty";
-            const record = records.get(position);
-            if (record?.status === "unavailable")
-                return "unavailable";
-            if (record?.metadataFailed || record?.status === "failed")
-                return "failed";
-            return !metadataRequired ||
-                !boundary ||
-                (record?.image && hasMetadata(record.image))
-                ? "ready"
-                : "loading";
-        }
-        function publish() {
-            trim();
-            const status = dataStatus();
-            if (status === "ready" || status === "empty")
-                awaitingInitialPage = false;
-            retained?.update([...records.values()].flatMap((record) => record.image ? [record.image.id] : []));
-            snapshot = Object.freeze({
-                ...snapshot,
-                position,
-                positionValid: snapshot.totalCountKnown &&
-                    snapshot.totalCount > 0 &&
-                    position <= snapshot.totalCount,
-                dataStatus: status,
-                initialLoadFailed: awaitingInitialPage && status === "failed",
-                metadataStatus: metadataStatus(),
-                dataRetrying: !stopped && records.get(position)?.status === "retrying",
-                entry: Object.freeze({
-                    ...context,
-                    images: Object.freeze([...records.values()].flatMap((record) => record.image ? [record.image] : [])),
-                }),
-                resources: counts(),
-            });
-            for (const listener of listeners)
-                listener();
-        }
-        function notify(notice) {
-            if (noticeTimer !== undefined)
-                clearTimeout(noticeTimer);
-            noticeTimer = undefined;
-            snapshot = Object.freeze({ ...snapshot, notice });
-            if (notice)
-                noticeTimer = setTimeout(() => {
-                    noticeTimer = undefined;
-                    snapshot = Object.freeze({ ...snapshot, notice: null });
-                    publish();
-                }, 1500);
-        }
-        function cancel(key, request) {
-            requests.delete(key);
-            if (request.timer !== undefined)
-                clearTimeout(request.timer);
-            request.abort.abort();
-            request.read?.release();
-        }
-        function cancelOutsideRange() {
-            const required = [
-                ...visiblePositions,
-                ...(prefetch
-                    ? browsingWindow(position, snapshot.totalCount, 25)
-                    : [position]),
-            ];
-            for (const [key, request] of requests) {
-                const outsideWindow = !visiblePositions.some((at) => at >= request.first && at <= request.last) &&
-                    (prefetch
-                        ? !required.some((at) => at >= request.first && at <= request.last)
-                        : request.last < position - 25 || request.first > position + 25);
-                const queuedForAnotherPosition = !prefetch &&
-                    !request.started &&
-                    (position < request.first || position > request.last);
-                if (outsideWindow || queuedForAnotherPosition)
-                    cancel(key, request);
-            }
-        }
-        function markFailed(request) {
-            const at = request.imageId
-                ? request.requestedAt
-                : position >= request.first && position <= request.last
-                    ? position
-                    : request.requestedAt;
-            const record = records.get(at);
-            if (record?.image && complete(record.image))
-                records.set(at, { ...record, metadataFailed: true });
-            if (initialGalleryPage || !record?.image || !complete(record.image))
-                records.set(at, {
-                    image: record?.image ?? null,
-                    status: "failed",
-                    version: record?.version ?? 0,
-                });
-        }
-        function merge(at, value, order, read, synchronized) {
-            const previous = records.get(at);
-            if (previous?.image && previous.image.id !== value.id)
-                return;
-            const update = readonlyCopy(read && writes ? writes.filterRead(value, read) : value);
-            const accepted = {};
-            const merged = { ...previous?.image };
-            const versions = { ...previous?.fieldVersions };
-            for (const [field, incoming] of Object.entries(update)) {
-                if (field === "paths") {
-                    const paths = { ...previous?.image?.paths };
-                    for (const [name, path] of Object.entries(update.paths)) {
-                        const key = `paths.${name}`;
-                        if ((versions[key] ?? 0) <= order) {
-                            Object.assign(paths, { [name]: path });
-                            versions[key] = order;
-                        }
-                    }
-                    merged.paths = Object.freeze(paths);
-                }
-                else if ((versions[field] ?? 0) <= order) {
-                    merged[field] = incoming;
-                    versions[field] = order;
-                    if (field === "rating100" || field === "o_counter")
-                        Object.assign(accepted, { [field]: incoming });
-                }
-            }
-            records.set(at, {
-                // Incoming fields and retained descendants are already immutable.
-                image: Object.freeze(merged),
-                status: previous?.status === "unavailable" ? "unavailable" : "ready",
-                version: Math.max(previous?.version ?? 0, order),
-                fieldVersions: versions,
-            });
-            if (read && Object.keys(accepted).length) {
-                const fields = { id: value.id, ...accepted };
-                if (synchronized)
-                    synchronized.push(fields);
-                else
-                    writes?.synchronizeReads([fields]);
-            }
-        }
-        function ensureAt(at) {
-            if (stopped ||
-                disposed ||
-                snapshot.totalCount === 0 ||
-                at > snapshot.totalCount)
-                return;
-            const record = records.get(at);
-            if (record?.status === "failed" || record?.status === "unavailable")
-                return;
-            const existing = record?.image;
-            const initialPage = initialGalleryPage && at === targetPosition;
-            if (!initialPage &&
-                existing &&
-                (complete(existing) || !boundary) &&
-                (at !== position ||
-                    !metadataRequired ||
-                    !boundary ||
-                    hasMetadata(existing) ||
-                    record?.metadataFailed))
-                return;
-            if (!boundary) {
-                records.set(at, { image: null, status: "failed", version: 0 });
-                return;
-            }
-            const requestedPage = Math.floor((at - 1) / 50) + 1;
-            const fetchImage = initialPage ? undefined : existing;
-            const key = fetchImage ? `image:${fetchImage.id}` : `page:${requestedPage}`;
-            const pending = requests.get(key);
-            if (pending) {
-                if (at === position)
-                    pending.selection = selection;
-                return;
-            }
-            requests.set(key, {
-                abort: new AbortController(),
-                first: fetchImage ? at : (requestedPage - 1) * 50 + 1,
-                last: fetchImage ? at : requestedPage * 50,
-                requestedAt: at,
-                page: requestedPage,
-                imageId: fetchImage?.id,
-                selection,
-                started: false,
-            });
-        }
-        function ensure() {
-            if (snapshot.refreshing)
-                return;
-            const required = prefetch && boundary
-                ? browsingWindow(position, snapshot.totalCount, 25)
-                : [position];
-            for (const at of new Set([...required, ...visiblePositions]))
-                ensureAt(at);
-            pump();
-            publish();
-        }
-        function pump() {
-            if (stopped || disposed)
-                return;
-            while (counts().dataRequests < 2) {
-                const next = [...requests]
-                    .filter(([, request]) => !request.started)
-                    .sort(([, a], [, b]) => {
-                    const distance = (request) => {
-                        const direct = Math.max(request.first - position, position - request.last, 0);
-                        return prefetch
-                            ? Math.min(direct, Math.abs(position + snapshot.totalCount - request.last), Math.abs(request.first + snapshot.totalCount - position))
-                            : direct;
-                    };
-                    return distance(a) - distance(b);
-                })[0];
-                if (!next)
-                    return;
-                if (counts().dataRequests + (needsPreview(next[1]) ? 2 : 1) > 2)
-                    return;
-                next[1].started = true;
-                void run(next[0], next[1]);
-            }
-        }
-        function needsPreview(request) {
-            return (initialGalleryPage &&
-                request.requestedAt === targetPosition &&
-                !!context.source?.galleryId &&
-                !!boundary?.galleryImage &&
-                !records.get(request.requestedAt)?.image);
-        }
-        function acceptTotal(count, order, request) {
-            if (order <= acceptedTotal)
-                return false;
-            acceptedTotal = order;
-            snapshot = Object.freeze({
-                ...snapshot,
-                totalCount: count,
-                totalCountKnown: true,
-            });
-            if (position > count) {
-                notify("list-changed");
-                if (request.selection === selection &&
-                    selectionKind === "jump" &&
-                    count > 0)
-                    position = count;
-            }
-            if (count === 0) {
-                if (explicitTarget)
-                    position = 0;
-                records.clear();
-                for (const [key, other] of requests)
-                    if (other !== request)
-                        cancel(key, other);
-            }
-            return true;
-        }
-        async function run(key, request) {
-            if (!boundary)
-                return;
-            const order = ++sequence;
-            request.read = writes?.beginRead();
-            const valid = () => !disposed &&
-                !stopped &&
-                !request.abort.signal.aborted &&
-                requests.get(key) === request;
-            request.timer = setTimeout(() => {
-                if (!valid())
-                    return;
-                markFailed(request);
-                cancel(key, request);
-                pump();
-                publish();
-            }, 30_000);
-            let followup = false;
-            try {
-                if (request.imageId) {
-                    const response = await boundary.image(request.imageId, request.abort.signal);
-                    if (!valid())
-                        return;
-                    if (response &&
-                        (response.id !== request.imageId || !complete(response)))
-                        throw new Error("The image response is incomplete or has an unexpected ID.");
-                    for (const [at, record] of records) {
-                        if (record.image?.id !== request.imageId)
-                            continue;
-                        if (response) {
-                            merge(at, response, order, request.read);
-                            if (metadataRequired && !hasMetadata(response)) {
-                                const accepted = records.get(at);
-                                if (accepted)
-                                    records.set(at, { ...accepted, metadataFailed: true });
-                            }
-                        }
-                        else
-                            records.set(at, {
-                                ...record,
-                                status: "unavailable",
-                                version: order,
-                            });
-                    }
-                }
-                else {
-                    if (needsPreview(request) &&
-                        context.source?.galleryId &&
-                        boundary.galleryImage) {
-                        request.previewPending = true;
-                        void boundary
-                            .galleryImage(context.source.galleryId, request.requestedAt - 1, request.abort.signal)
-                            .then((image) => {
-                            if (!valid() ||
-                                !initialGalleryPage ||
-                                !image ||
-                                records.get(request.requestedAt)?.image)
-                                return;
-                            merge(request.requestedAt, image, order, request.read);
-                            snapshot = Object.freeze({
-                                ...snapshot,
-                                image: records.get(position)?.image ?? null,
-                            });
-                            publish();
-                        })
-                            .catch(() => {
-                            /* The effective page remains authoritative when preview lookup fails. */
-                        })
-                            .finally(() => {
-                            request.previewPending = false;
-                            if (valid()) {
-                                pump();
-                                publish();
-                            }
-                        });
-                    }
-                    const response = await boundary.page({
-                        ...context.variables,
-                        filter: {
-                            ...context.variables.filter,
-                            page: request.page,
-                            per_page: 50,
-                        },
-                    }, request.abort.signal);
-                    if (!valid())
-                        return;
-                    if (!Number.isSafeInteger(response.totalCount) ||
-                        response.totalCount < 0 ||
-                        response.images.length > 50)
-                        throw new Error("The image page response is invalid.");
-                    const synchronized = [];
-                    if (initialGalleryPage && request.requestedAt === targetPosition) {
-                        for (let at = request.first; at <= request.last; at++)
-                            records.delete(at);
-                        initialGalleryPage = false;
-                    }
-                    response.images.forEach((value, index) => {
-                        const at = (request.page - 1) * 50 + index + 1;
-                        if (at <= response.totalCount)
-                            merge(at, value, order, request.read, synchronized);
-                    });
-                    writes?.synchronizeReads(synchronized);
-                    const previousPosition = position;
-                    acceptTotal(response.totalCount, order, request);
-                    followup =
-                        position !== previousPosition && !records.get(position)?.image;
-                    if (position >= request.first &&
-                        position <= request.last &&
-                        position <= snapshot.totalCount) {
-                        if (!records.get(position)?.image)
-                            markFailed(request);
-                        else if (!complete(records.get(position)?.image) ||
-                            (metadataRequired &&
-                                !hasMetadata(records.get(position)?.image)))
-                            followup = true;
-                    }
-                }
-                snapshot = Object.freeze({
-                    ...snapshot,
-                    image: snapshot.totalCount === 0
-                        ? null
-                        : (records.get(position)?.image ??
-                            (position > snapshot.totalCount ? snapshot.image : null)),
-                });
-            }
-            catch {
-                if (valid())
-                    markFailed(request);
-            }
-            finally {
-                if (requests.get(key) === request) {
-                    if (request.previewPending)
-                        request.abort.abort();
-                    if (request.timer !== undefined)
-                        clearTimeout(request.timer);
-                    requests.delete(key);
-                    cancelOutsideRange();
-                    if (followup)
-                        ensureAt(position);
-                    if (prefetch) {
-                        for (const at of browsingWindow(position, snapshot.totalCount, 25))
-                            if (records.get(at)?.image)
-                                ensureAt(at);
-                    }
-                    pump();
-                    publish();
-                }
-                request.read?.release();
-            }
-        }
-        publish();
-        function stop() {
-            if (stopped)
-                return;
-            stopped = true;
-            refreshRequest?.abort();
-            refreshRead?.release();
-            clearTimeout(refreshTimer);
-            clearTimeout(noticeTimer);
-            for (const [key, request] of requests)
-                cancel(key, request);
-            publish();
-        }
-        return {
-            refresh(next, key, retry = false) {
-                if (disposed || stopped || !boundary || next.listId !== context.listId)
-                    return "invalid";
-                if (!retry && key === refreshKey)
-                    return "ignored";
-                refreshKey = key;
-                refreshEntry = readonlyCopy({ ...next, images: [] });
-                refreshRequest?.abort();
-                refreshRead?.release();
-                clearTimeout(refreshTimer);
-                for (const [requestKey, request] of requests)
-                    cancel(requestKey, request);
-                records.clear();
-                initialGalleryPage = false;
-                const abort = new AbortController();
-                refreshRequest = abort;
-                const version = snapshot.collectionVersion + 1;
-                context = readonlyCopy({ ...next, images: [], imageOffset: 0 });
-                snapshot = Object.freeze({
-                    ...snapshot,
-                    collectionVersion: version,
-                    refreshing: true,
-                    refreshFailed: false,
-                });
-                publish();
-                const read = writes?.beginRead();
-                refreshRead = read;
-                const valid = () => !disposed &&
-                    !stopped &&
-                    !abort.signal.aborted &&
-                    refreshRequest === abort;
-                const fail = () => {
-                    if (!valid())
-                        return;
-                    abort.abort();
-                    clearTimeout(refreshTimer);
-                    read?.release();
-                    records.clear();
-                    snapshot = Object.freeze({ ...snapshot, refreshFailed: true });
-                    publish();
-                };
-                refreshTimer = setTimeout(fail, 30_000);
-                void (async () => {
-                    try {
-                        let target = Math.max(1, position);
-                        let page = Math.floor((target - 1) / 50) + 1;
-                        let response;
-                        // Each follow-up moves to a strictly lower page, bounded by the timeout.
-                        for (;;) {
-                            response = await boundary.page({
-                                ...context.variables,
-                                filter: { ...context.variables.filter, page, per_page: 50 },
-                            }, abort.signal);
-                            if (!valid())
-                                return;
-                            if (!Number.isSafeInteger(response.totalCount) ||
-                                response.totalCount < 0 ||
-                                response.images.length > 50)
-                                throw new Error("The refreshed image page is invalid.");
-                            target =
-                                response.totalCount === 0
-                                    ? 0
-                                    : Math.min(target, response.totalCount);
-                            const finalPage = Math.floor((Math.max(1, target) - 1) / 50) + 1;
-                            if (!target || finalPage === page)
-                                break;
-                            page = finalPage;
-                        }
-                        const order = ++sequence;
-                        const synchronized = [];
-                        response.images.forEach((image, index) => {
-                            const at = (page - 1) * 50 + index + 1;
-                            if (at <= response.totalCount)
-                                merge(at, image, order, read, synchronized);
-                        });
-                        if (target && !records.get(target)?.image)
-                            throw new Error("The refreshed position is missing.");
-                        writes?.synchronizeReads(synchronized);
-                        position = target;
-                        acceptedTotal = order;
-                        snapshot = Object.freeze({
-                            ...snapshot,
-                            totalCount: response.totalCount,
-                            totalCountKnown: true,
-                            refreshing: false,
-                            refreshFailed: false,
-                            image: records.get(position)?.image ?? null,
-                            notice: null,
-                        });
-                        clearTimeout(refreshTimer);
-                        refreshRequest = undefined;
-                        publish();
-                        ensure();
-                    }
-                    catch {
-                        fail();
-                    }
-                    finally {
-                        read?.release();
-                    }
-                })();
-                return "accepted";
-            },
-            getSnapshot: () => snapshot,
-            imageAt: (at) => records.get(at)?.image ?? null,
-            setVisiblePositions(positions) {
-                if (stopped ||
-                    disposed ||
-                    (positions.length === visiblePositions.length &&
-                        positions.every((at, index) => at === visiblePositions[index])))
-                    return;
-                visiblePositions = positions;
-                cancelOutsideRange();
-                ensure();
-            },
-            getMediaDemand() {
-                const neighbors = browsingWindow(position, snapshot.totalCount, 25);
-                const neighborPositions = new Set(neighbors);
-                const at = (radius) => (position > snapshot.totalCount &&
-                    snapshot.image &&
-                    snapshot.totalCount > 0
-                    ? [position]
-                    : radius === 25
-                        ? neighbors
-                        : browsingWindow(position, snapshot.totalCount, radius)).flatMap((at, distance) => {
-                    const record = records.get(at);
-                    return record?.image && record.status !== "unavailable"
-                        ? [{ image: record.image, distance }]
-                        : [];
-                });
-                return {
-                    collectionVersion: snapshot.collectionVersion,
-                    current: snapshot.dataStatus === "empty" ||
-                        snapshot.dataStatus === "unavailable"
-                        ? null
-                        : snapshot.image,
-                    thumbnails: [
-                        ...at(25),
-                        ...visiblePositions
-                            .filter((value) => !neighborPositions.has(value))
-                            .flatMap((value) => {
-                            const record = records.get(value);
-                            return record?.image && record.status !== "unavailable"
-                                ? [
-                                    {
-                                        image: record.image,
-                                        distance: Math.abs(value - position),
-                                    },
-                                ]
-                                : [];
-                        }),
-                    ],
-                    originals: at(1),
-                    cachedImages: [...records.values()].flatMap((record) => record.image && record.status !== "unavailable" ? [record.image] : []),
-                };
-            },
-            acceptMetadata(fields) {
-                if (stopped || disposed)
-                    return;
-                for (const [at, record] of records) {
-                    if (record.image?.id === fields.id)
-                        merge(at, { paths: {}, ...fields }, ++sequence);
-                }
-                snapshot = Object.freeze({
-                    ...snapshot,
-                    image: snapshot.refreshing
-                        ? snapshot.image?.id === fields.id
-                            ? readonlyCopy({ ...snapshot.image, ...fields })
-                            : snapshot.image
-                        : (records.get(position)?.image ?? null),
-                });
-                publish();
-            },
-            start: ensure,
-            requireMetadata(required) {
-                if (metadataRequired === required)
-                    return;
-                metadataRequired = required;
-                ensure();
-            },
-            stop,
-            subscribe(listener) {
-                listeners.add(listener);
-                return () => {
-                    listeners.delete(listener);
-                };
-            },
-            select(command) {
-                if (stopped || disposed)
-                    return "ignored";
-                if (snapshot.refreshing) {
-                    if (command.type === "retry-data" &&
-                        snapshot.refreshFailed &&
-                        refreshEntry &&
-                        refreshKey)
-                        return this.refresh(refreshEntry, refreshKey, true);
-                    return "ignored";
-                }
-                if (!snapshot.totalCountKnown && command.type !== "retry-data")
-                    return "ignored";
-                if (command.type === "retry-metadata") {
-                    const failed = records.get(position);
-                    if (!failed?.metadataFailed && failed?.status !== "failed")
-                        return "ignored";
-                    records.set(position, {
-                        ...failed,
-                        metadataFailed: false,
-                        status: failed.status === "failed" ? "retrying" : failed.status,
-                    });
-                    ensure();
-                    return "accepted";
-                }
-                if (command.type === "retry-data") {
-                    const failed = records.get(position);
-                    if (failed?.status !== "failed")
-                        return "ignored";
-                    records.set(position, { ...failed, status: "retrying" });
-                    ensure();
-                    return "accepted";
-                }
-                const steps = command.type === "jump" ? 1 : (command.steps ?? 1);
-                if (!Number.isSafeInteger(steps) || steps < 1)
-                    return "invalid";
-                const total = snapshot.totalCount;
-                const direction = command.type === "next" ? 1 : -1;
-                // Compute the position before the final step without loading intermediate images.
-                // Preserve the notice produced by repeated single steps, including wraparound.
-                const initial = position > total ? (direction > 0 ? 0 : total + 1) : position;
-                const previous = steps === 1 || !total
-                    ? initial
-                    : ((((initial - 1 + direction * ((steps - 1) % total)) % total) +
-                        total) %
-                        total) +
-                        1;
-                const target = command.type === "jump" ? command.position : previous + direction;
-                if (command.type === "jump" &&
-                    (!Number.isSafeInteger(target) ||
-                        target < 1 ||
-                        target > snapshot.totalCount)) {
-                    notify("invalid-position");
-                    publish();
-                    return "invalid";
-                }
-                if (snapshot.totalCount === 0 ||
-                    (snapshot.totalCount === 1 && position === 1))
-                    return "ignored";
-                selection++;
-                selectionKind = command.type === "jump" ? "jump" : "step";
-                notify(target > snapshot.totalCount
-                    ? "wrap-start"
-                    : target < 1
-                        ? "wrap-end"
-                        : null);
-                position =
-                    target > snapshot.totalCount
-                        ? 1
-                        : target < 1
-                            ? snapshot.totalCount
-                            : target;
-                cancelOutsideRange();
-                const cached = records.get(position);
-                if (cached) {
-                    records.delete(position);
-                    records.set(position, cached);
-                }
-                snapshot = Object.freeze({ ...snapshot, image: cached?.image ?? null });
-                ensure();
-                return "accepted";
-            },
-            dispose() {
-                if (disposed)
-                    return;
-                stop();
-                disposed = true;
-                clearTimeout(noticeTimer);
-                for (const [key, request] of requests)
-                    cancel(key, request);
-                records.clear();
-                retained?.dispose();
-                listeners.clear();
-                snapshot = Object.freeze({
-                    ...snapshot,
-                    entry: Object.freeze({ ...context, images: Object.freeze([]) }),
-                    image: null,
-                    dataRetrying: false,
-                    resources: counts(),
-                });
-            },
-        };
+    function writeChangesBrowsingSet(entry, field) {
+        const sort = entry.variables.filter.sort;
+        const sorts = field === "rating100" ? ["rating", "rating100"] : ["o_counter", "o_count"];
+        const containsField = (value) => !!value &&
+            typeof value === "object" &&
+            Object.entries(value).some(([key, child]) => key === field || containsField(child));
+        return (sorts.includes(sort ?? "") || containsField(entry.variables.image_filter));
     }
 
     const filmstripDuration = 350;
@@ -7886,7 +8024,7 @@
                 };
                 let feedbackTimer;
                 const syncSlideshow = () => {
-                    if (snapshot.refreshFailed)
+                    if (snapshot.refreshFailed || positionBlocked(snapshot))
                         slideshow.stop();
                     if (snapshot.media.thumbnail.status === "failed" &&
                         snapshot.media.original.status === "failed")
@@ -8048,6 +8186,14 @@
                     if (snapshot.status !== "open")
                         return;
                     const next = collection.getSnapshot();
+                    if (snapshot.positionCheck &&
+                        !next.positionCheck &&
+                        next.image?.id === snapshot.image?.id) {
+                        animateFilmstrip = false;
+                    }
+                    if (!positionBlocked(snapshot) && positionBlocked(next)) {
+                        filmstripInput.discard();
+                    }
                     if ((snapshot.refreshing && !next.refreshing) ||
                         next.collectionVersion !== snapshot.collectionVersion) {
                         input.interrupt();
@@ -8222,11 +8368,13 @@
                         const edges = view.gestureEligibility(snapshot);
                         return {
                             width: edges.width,
-                            previous: !snapshot.refreshing &&
+                            previous: !positionBlocked(snapshot) &&
+                                !snapshot.refreshing &&
                                 snapshot.totalCountKnown &&
                                 snapshot.totalCount > 1 &&
                                 edges.previous,
-                            next: !snapshot.refreshing &&
+                            next: !positionBlocked(snapshot) &&
+                                !snapshot.refreshing &&
                                 snapshot.totalCountKnown &&
                                 snapshot.totalCount > 1 &&
                                 edges.next,
@@ -8312,6 +8460,7 @@
                     attachVideoDisplay: media.attachVideoDisplay,
                     handleFilmstripInput: (event) => transaction(() => {
                         if (snapshot.status !== "open" ||
+                            positionBlocked(snapshot) ||
                             snapshot.refreshing ||
                             !snapshot.totalCountKnown ||
                             !snapshot.filmstrip.visible ||
@@ -8398,6 +8547,15 @@
                                     "measure-canvas",
                                     "set-visible-media",
                                     "set-originals-paused",
+                                ].includes(command.type))
+                                return "ignored";
+                            if (positionBlocked(snapshot) &&
+                                [
+                                    "next",
+                                    "previous",
+                                    "jump",
+                                    "select-filmstrip",
+                                    "toggle-slideshow",
                                 ].includes(command.type))
                                 return "ignored";
                             if ((snapshot.refreshing || !snapshot.totalCountKnown) &&
@@ -9107,6 +9265,7 @@
             totalCount: seed.totalCount,
             images: seed.images,
             imageOffset: seed.imageOffset,
+            verifyPosition: seed.verifyPosition,
             targetPosition: seed.targetPosition,
             intent: seed.intent,
         };
@@ -9122,6 +9281,7 @@
             images: entry.images,
             imageId,
             imageOffset: entry.imageOffset,
+            verifyPosition: entry.verifyPosition,
             targetPosition: entry.targetPosition,
             intent: entry.intent,
         };
@@ -9135,16 +9295,16 @@
                 fallback?.();
                 return "invalid";
             }
+            let status;
             try {
-                const result = port.open(entry, seed.imageId ?? "");
-                if (result.status === "invalid")
-                    fallback?.();
-                return result.status;
+                status = port.open(entry, seed.imageId ?? "").status;
             }
             catch {
-                fallback?.();
-                return "invalid";
+                status = "invalid";
             }
+            if (status === "invalid")
+                fallback?.();
+            return status;
         }
         function refresh(seed, changeKey) {
             if (seed.lifetime && !seed.lifetime.active)
@@ -9696,6 +9856,112 @@
         api.patch.instead("GalleryCard.Image", (props, second, third) => (React.createElement(Card, { props: props, next: nextInChain(second, third), second: typeof second === "function" ? undefined : second })));
     }
 
+    // A list extension can clone the host filter to point at the first loaded
+    // page. Compare the two raw filters before applying the entity constraints.
+    function renderedQuery(descriptor, rendered, variables) {
+        if (descriptor.images !== rendered.images ||
+            descriptor.totalCount !== rendered.totalCount)
+            return null;
+        if (descriptor.filter === rendered.filter)
+            return variables;
+        const { per_page: size, page } = variables.filter;
+        if (rendered.images.length <= size)
+            return null;
+        try {
+            const first = rendered.filter.currentPage;
+            if (!Number.isSafeInteger(first) ||
+                first < 1 ||
+                first > page ||
+                (page - first) * size >= rendered.images.length)
+                return null;
+            const key = (filter) => JSON.stringify({
+                ...filter.makeFindFilter(),
+                page: first,
+                criteria: filter.makeFilter(),
+            });
+            if (rendered.filter.itemsPerPage !== size ||
+                rendered.filter.makeFindFilter().page !== first ||
+                key(descriptor.filter) !== key(rendered.filter))
+                return null;
+            return { ...variables, filter: { ...variables.filter, page: first } };
+        }
+        catch {
+            return null;
+        }
+    }
+    function imageListSeed(entry, imageId, index) {
+        const { page, per_page: size } = entry.variables.filter;
+        if (!Number.isSafeInteger(size) ||
+            size < 1 ||
+            !imageId ||
+            index < 0 ||
+            entry.images[index]?.id !== imageId ||
+            entry.images.some((image, i) => i !== index && image.id === imageId))
+            return null;
+        const merged = entry.images.length > size;
+        if (!merged && entry.images.length <= maxSeedImages)
+            return entry;
+        const pageStart = Math.floor(index / size) * size;
+        const start = Math.max(pageStart, Math.min(index - Math.floor(maxSeedImages / 2), pageStart + size - maxSeedImages));
+        return {
+            ...entry,
+            variables: {
+                ...entry.variables,
+                filter: { ...entry.variables.filter, page: page + pageStart / size },
+            },
+            images: entry.images.slice(start, Math.min(start + maxSeedImages, pageStart + size)),
+            imageOffset: start - pageStart,
+            verifyPosition: merged,
+        };
+    }
+    function fingerprint(images, start = 0, length = images.length) {
+        let hash = 2166136261;
+        for (let index = start; index < start + length; index++) {
+            for (const character of `${images[index]?.id}\0`)
+                hash = Math.imul(hash ^ character.charCodeAt(0), 16777619);
+        }
+        return { firstId: images[start]?.id, length, hash: hash >>> 0 };
+    }
+    // Match the previous run inside an expanded list, even after a prepend
+    // with de-duplication. Keep only bounded fingerprints, never the old arrays.
+    function createListObserver() {
+        const pages = new Map();
+        let previous;
+        let revision = 0;
+        return (entry) => {
+            const query = browsingIdentity(entry);
+            const { page, per_page: size } = entry.variables.filter;
+            const key = `${page}/${size}`;
+            const items = fingerprint(entry.images);
+            const different = previous &&
+                (previous.query !== query || previous.count !== entry.totalCount);
+            if (different)
+                pages.clear();
+            const expanded = previous && items.length > size && items.length > previous.items.length;
+            const old = expanded ? previous?.items : pages.get(key);
+            let changed = !!different;
+            if (old && !changed) {
+                const start = expanded && previous?.page !== key
+                    ? entry.images.findIndex((image) => image.id === old.firstId)
+                    : 0;
+                changed =
+                    start < 0 ||
+                        start + old.length > items.length ||
+                        (!expanded && items.length !== old.length) ||
+                        old.hash !==
+                            (old.length === items.length
+                                ? items
+                                : fingerprint(entry.images, start, old.length)).hash;
+            }
+            pages.delete(key);
+            pages.set(key, items);
+            if (pages.size > 20)
+                pages.delete(pages.keys().next().value ?? "");
+            previous = { query, count: entry.totalCount, page: key, items };
+            return changed ? `host:${++revision}` : null;
+        };
+    }
+
     const ratingMutation = client.gql `
   mutation GlideViewerRateImage($input: ImageUpdateInput!) {
     imageUpdate(input: $input) { __typename id rating100 }
@@ -9948,13 +10214,42 @@
             refresh: (entry, changeKey) => controller.refresh(entry, changeKey),
             closeEntry: (listId) => controller.closeEntry(listId),
         });
-        const imageListAdapter = entries.registerAdapter({
-            toSeed: ({ entry, imageId, intent, lifetime }) => ({
-                ...seedFromEntry(entry, imageId, lifetime),
-                intent,
-            }),
-            fallback: (event) => event.fallback(),
-        });
+        function openImage(entry, index, intent, lifetime, notifications, fallback) {
+            if (lifetime && !lifetime.active)
+                return "ignored";
+            const id = entry?.images[index]?.id;
+            const seed = entry && id ? imageListSeed(entry, id, index) : null;
+            const sort = entry?.variables.filter.sort;
+            const openNative = () => {
+                const messages = messagesFor(notifications.locale).viewer;
+                const content = sort === "random" || sort === "random_-1"
+                    ? messages.fallbackRandom
+                    : !entry
+                        ? messages.fallbackList
+                        : !seed || (seed.verifyPosition && !browser.data)
+                            ? messages.fallbackPosition
+                            : messages.fallback;
+                try {
+                    notifications.toast.toast({
+                        content,
+                        variant: "warning",
+                        delay: 5000,
+                        priority: 10,
+                    });
+                }
+                catch (error) {
+                    console.warn("The Stash preview notice could not be shown.", error);
+                }
+                fallback();
+            };
+            if (!seed ||
+                typeof api.ReactDOM?.createPortal !== "function" ||
+                (seed.verifyPosition && !browser.data)) {
+                openNative();
+                return "invalid";
+            }
+            return entries.open({ ...seedFromEntry(seed, id, lifetime), intent }, openNative);
+        }
         installed[installation] = controller;
         const InformationPanel = createInformationPanel(api);
         const ImageControls = createImageControls(api);
@@ -10004,7 +10299,7 @@
                         ? { ...entity, scopeId: listId }
                         : null;
             const commonOwner = React.useContext(CommonOwner);
-            const observed = React.useMemo(() => ({ current: null }), [listId]);
+            const observe = React.useMemo(createListObserver, [listId]);
             const lifetime = React.useMemo(() => entries.register(listId), [listId]);
             React.useEffect(() => {
                 lifetime.activate();
@@ -10103,7 +10398,7 @@
                     source,
                     descriptor,
                     variables,
-                    observed,
+                    observe,
                 } },
                 content,
                 commonOwner ? null : React.createElement(ViewerOwner, { listId: listId })));
@@ -10246,6 +10541,7 @@
             const failedCollection = snapshot.refreshFailed ||
                 snapshot.initialLoadFailed ||
                 (!snapshot.totalCountKnown && snapshot.dataStatus === "failed");
+            const navigationBlocked = failedCollection || positionBlocked(snapshot);
             const showMedia = snapshot.dataStatus !== "empty" &&
                 snapshot.dataStatus !== "unavailable" &&
                 snapshot.media.kind !== "no-file" &&
@@ -10286,6 +10582,13 @@
                         React.createElement("div", { className: "glide-media-feedback", ref: swipeDisplay.feedback, style: {
                                 visibility: snapshot.mainSwipe.committed ? "hidden" : undefined,
                             }, "data-image-id": snapshot.image?.id, "aria-live": "polite" },
+                            positionBlocked(snapshot) ? (React.createElement("button", { type: "button", className: "glide-media-message glide-retry-message glide-position-retry", disabled: snapshot.status !== "open" ||
+                                    snapshot.positionCheck === "retrying", onClick: () => session.dispatch({
+                                    type: "retry-position",
+                                    source: "button",
+                                }) }, snapshot.positionCheck === "retrying"
+                                ? common.retrying
+                                : messages.loading.positionFailed)) : null,
                             snapshot.dataStatus === "failed" || snapshot.dataRetrying ? (React.createElement("button", { className: "glide-media-message glide-retry-message", type: "button", disabled: snapshot.dataRetrying || snapshot.status !== "open", onClick: () => session.dispatch({ type: "retry-data", source: "button" }) }, snapshot.dataRetrying
                                 ? common.retrying
                                 : messages.loading.dataFailed)) : null,
@@ -10330,13 +10633,13 @@
                     snapshot.totalCount > 1 ? (React.createElement(React.Fragment, null,
                         React.createElement("button", { className: "glide-nav-zone glide-nav-left", type: "button", "aria-label": messages.navigation.previous, disabled: snapshot.status !== "open" ||
                                 snapshot.refreshing ||
-                                failedCollection ||
+                                navigationBlocked ||
                                 !snapshot.totalCountKnown, title: messages.navigation.previous, onClick: () => session.dispatch({ type: "previous", source: "button" }) },
                             React.createElement("span", { className: "glide-nav-icon" },
                                 React.createElement(IconChevronLeft, { size: 28, stroke: 1.8, "aria-hidden": "true" }))),
                         React.createElement("button", { className: "glide-nav-zone glide-nav-right", type: "button", "aria-label": messages.navigation.next, disabled: snapshot.status !== "open" ||
                                 snapshot.refreshing ||
-                                failedCollection ||
+                                navigationBlocked ||
                                 !snapshot.totalCountKnown, title: messages.navigation.next, onClick: () => session.dispatch({ type: "next", source: "button" }) },
                             React.createElement("span", { className: "glide-nav-icon" },
                                 React.createElement(IconChevronRight, { size: 28, stroke: 1.8, "aria-hidden": "true" }))))) : null,
@@ -10347,7 +10650,7 @@
                                 React.createElement("button", { className: `glide-counter${jumpOpen ? " active" : ""}`, type: "button", disabled: snapshot.totalCount === 0 ||
                                         snapshot.status !== "open" ||
                                         snapshot.refreshing ||
-                                        failedCollection ||
+                                        navigationBlocked ||
                                         !snapshot.totalCountKnown, "aria-label": messages.navigation.jump, title: messages.navigation.jump, "aria-expanded": jumpOpen, onClick: () => {
                                         setJumpValue(snapshot.positionValid ? String(snapshot.position) : "");
                                         setJumpOpen(!jumpOpen);
@@ -10370,7 +10673,7 @@
                                     } },
                                     React.createElement("input", { ref: jumpInput, disabled: snapshot.status !== "open" ||
                                             snapshot.refreshing ||
-                                            failedCollection ||
+                                            navigationBlocked ||
                                             !snapshot.totalCountKnown, className: "glide-jump-input", type: "number", inputMode: "numeric", min: 1, max: snapshot.totalCount, step: 1, value: jumpValue, "aria-label": messages.navigation.position, onChange: (event) => setJumpValue(event.target.value), onKeyDown: (event) => {
                                             if (event.key === "Escape") {
                                                 event.preventDefault();
@@ -10379,7 +10682,7 @@
                                         } }),
                                     React.createElement("button", { className: "glide-jump-button", type: "submit", disabled: snapshot.status !== "open" ||
                                             snapshot.refreshing ||
-                                            failedCollection ||
+                                            navigationBlocked ||
                                             !snapshot.totalCountKnown, "aria-label": messages.navigation.go, title: messages.navigation.go },
                                         React.createElement(IconArrowRight, { size: 16, stroke: 1.8, "aria-hidden": "true" })))) : null),
                             React.createElement("button", { className: `glide-tool-btn glide-information-toggle${snapshot.informationOpen ? " active" : ""}`, type: "button", "aria-label": messages.information.title, title: messages.information.title, "aria-expanded": snapshot.informationOpen, disabled: snapshot.status !== "open" || failedCollection, onClick: () => session.dispatch({
@@ -10417,16 +10720,17 @@
                     value: generation.current.value + 1,
                 };
             }
-            const matches = scope?.descriptor?.filter === props.filter &&
-                scope.descriptor.images === props.images &&
-                scope.descriptor.totalCount === props.totalCount;
-            const entry = scope?.kind && scope.variables && matches
+            const notifications = useNotifications();
+            const variables = scope?.descriptor && scope.variables
+                ? renderedQuery(scope.descriptor, props, scope.variables)
+                : null;
+            const entry = scope?.kind && variables
                 ? {
                     listId: scope.listId,
                     generation: generation.current.value,
                     kind: scope.kind,
                     source: scope.source ?? undefined,
-                    variables: scope.variables,
+                    variables,
                     totalCount: props.totalCount,
                     images: props.images,
                 }
@@ -10434,37 +10738,12 @@
             React.useEffect(() => {
                 if (!entry?.source || !scope)
                     return;
-                const query = browsingIdentity(entry);
-                const page = `${entry.variables.filter.page}/${entry.variables.filter.per_page}`;
-                // Retain bounded page fingerprints, not a second index of image IDs.
-                let hash = 2166136261;
-                for (const image of entry.images)
-                    for (const character of `${image.id}\0`)
-                        hash = Math.imul(hash ^ character.charCodeAt(0), 16777619);
-                const fingerprint = `${entry.images.length}:${hash >>> 0}`;
-                const previous = scope.observed.current;
-                const changed = previous &&
-                    (previous.query !== query ||
-                        previous.count !== entry.totalCount ||
-                        (previous.pages.has(page) &&
-                            previous.pages.get(page) !== fingerprint));
-                const pages = previous?.query === query ? previous.pages : new Map();
-                pages.delete(page);
-                pages.set(page, fingerprint);
-                if (pages.size > 20)
-                    pages.delete(pages.keys().next().value ?? "");
-                const revision = (previous?.revision ?? 0) + (changed ? 1 : 0);
-                scope.observed.current = {
-                    query,
-                    count: entry.totalCount,
-                    pages,
-                    revision,
-                };
-                if (changed)
-                    entries.refresh(seedFromEntry(entry), `host:${revision}`);
+                const change = scope.observe(entry);
+                if (change)
+                    entries.refresh(seedFromEntry({ ...entry, images: [] }), change);
             });
             const content = next(props, second);
-            if (entry?.source &&
+            if (scope?.source &&
                 React.isValidElement(content) &&
                 content.props.images === props.images) {
                 const preview = content.props.onPreview;
@@ -10481,30 +10760,14 @@
                                     lastWallPosition = null;
                             });
                         }
-                        const image = entry.images[index];
-                        if (image && typeof api.ReactDOM?.createPortal === "function") {
-                            const result = imageListAdapter.open({
-                                entry,
-                                imageId: image.id,
-                                intent: preview ? "image-preview" : "image-wall",
-                                lifetime: scope?.lifetime,
-                                fallback: () => {
-                                    if (preview && event)
-                                        preview(index, event);
-                                    else
-                                        wall?.(index);
-                                },
-                            });
-                            if (result !== "invalid") {
-                                event?.preventDefault();
-                                return;
-                            }
-                            return;
-                        }
-                        if (preview && event)
-                            preview(index, event);
-                        else
-                            wall?.(index);
+                        const result = openImage(entry, index, preview ? "image-preview" : "image-wall", scope.lifetime, notifications, () => {
+                            if (preview && event)
+                                preview(index, event);
+                            else
+                                wall?.(index);
+                        });
+                        if (result !== "invalid")
+                            event?.preventDefault();
                     };
                     return (React.createElement(Entry.Provider, { value: null }, React.cloneElement(content, preview ? { onPreview: open } : { handleImageOpen: open })));
                 }
@@ -10514,38 +10777,18 @@
         function CardEntry({ props, next, second, }) {
             const entry = React.useContext(Entry);
             const scope = React.useContext(Scope);
-            const { locale, toast } = useNotifications();
+            const notifications = useNotifications();
             const commonOwner = React.useContext(CommonOwner);
             if (commonOwner && !entry)
                 return next(props, second);
             const preview = props.onPreview;
             const onPreview = preview
                 ? (event) => {
-                    const fallback = () => {
-                        try {
-                            toast.toast({
-                                content: messagesFor(locale).viewer.fallback,
-                                variant: "warning",
-                            });
-                        }
-                        catch (error) {
-                            console.warn("The Stash preview notice could not be shown.", error);
-                        }
-                        preview(event);
-                    };
-                    if (entry && typeof api.ReactDOM?.createPortal === "function") {
-                        const result = imageListAdapter.open({
-                            entry,
-                            imageId: props.image.id,
-                            intent: "image-preview",
-                            lifetime: scope?.lifetime,
-                            fallback,
-                        });
-                        if (result !== "invalid")
-                            event.preventDefault();
-                        return;
-                    }
-                    fallback();
+                    const index = entry?.images.findIndex((image) => image.id === props.image.id) ??
+                        -1;
+                    const result = openImage(entry, index, "image-preview", scope?.lifetime, notifications, () => preview(event));
+                    if (result !== "invalid")
+                        event.preventDefault();
                 }
                 : undefined;
             return next({ ...props, onPreview }, second);
