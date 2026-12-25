@@ -20,7 +20,7 @@
   const { faGear } = FontAwesomeSolid;
   const { useConfiguration } = PluginApi.utils.StashService;
   const { IntlProvider, FormattedMessage } = Intl;
-  const PLUGIN_VERSION = "1.2.0";
+  const PLUGIN_VERSION = "1.2.1";
   const pluginID = "external-player-launcher";
   const iconsPath = "./plugin/external-player-launcher/assets/icons";
   const localesBase = `./plugin/external-player-launcher/assets/locales`;
@@ -569,26 +569,32 @@
       /* @__PURE__ */ React.createElement(ExternalPlayerButtonList, { sceneProps })
     );
   }
-  PluginApi.patch.after(
+  PluginApi.patch.before(
     "ScenePage.Tabs",
-    function(props, _, original) {
+    function(props, context) {
       const settings = readSettings();
-      if (!settings.showSceneDetailButtons) return original;
-      original.props.children.push(
-        /* @__PURE__ */ React.createElement(ExternalPlayerTabLabel, null)
-      );
-      return original;
+      if (!settings.showSceneDetailButtons) return [props, context];
+      return [
+        {
+          ...props,
+          children: /* @__PURE__ */ React.createElement(React.Fragment, null, props.children, /* @__PURE__ */ React.createElement(ExternalPlayerTabLabel, null))
+        },
+        context
+      ];
     }
   );
-  PluginApi.patch.after(
+  PluginApi.patch.before(
     "ScenePage.TabContent",
-    function(props, _, original) {
+    function(props, context) {
       const settings = readSettings();
-      if (!settings.showSceneDetailButtons) return original;
-      original.props.children.push(
-        /* @__PURE__ */ React.createElement(ExternalPlayerTabContent, { sceneProps: props })
-      );
-      return original;
+      if (!settings.showSceneDetailButtons) return [props, context];
+      return [
+        {
+          ...props,
+          children: /* @__PURE__ */ React.createElement(React.Fragment, null, props.children, /* @__PURE__ */ React.createElement(ExternalPlayerTabContent, { sceneProps: props }))
+        },
+        context
+      ];
     }
   );
   PluginApi.patch.after(
